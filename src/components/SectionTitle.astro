@@ -1,0 +1,16 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  description?: string;
+  align?: "left" | "center";
+}
+
+const { eyebrow, title, description, align = "left" } = Astro.props;
+---
+
+<header class:list={["max-w-3xl", align === "center" && "mx-auto text-center"]}>
+  {eyebrow && <p class:list={["eyebrow", align === "center" && "justify-center"]}>{eyebrow}</p>}
+  <h2 class="display mt-4 text-3xl text-forest-950 sm:text-4xl lg:text-5xl">{title}</h2>
+  {description && <p class="lead mt-5">{description}</p>}
+</header>

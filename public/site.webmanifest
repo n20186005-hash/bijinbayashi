@@ -1,0 +1,11 @@
+{
+  "name": "美人林ガイド",
+  "short_name": "美人林",
+  "description": "新潟県十日町市・松之山の美人林 非公式ガイド",
+  "lang": "ja-JP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8faf7",
+  "theme_color": "#173126",
+  "icons": []
+}

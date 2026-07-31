@@ -1,0 +1,32 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+}
+
+const {
+  eyebrow,
+  title,
+  description,
+  image = "/images/bijinbayashi-landscape.webp",
+  imageAlt = "美人林のブナ林",
+} = Astro.props;
+---
+
+<section class="relative overflow-hidden bg-forest-950 text-white">
+  <div class="absolute inset-0">
+    <img src={image} alt="" class="h-full w-full object-cover opacity-45" width="1400" height="1050" />
+    <div class="absolute inset-0 bg-gradient-to-r from-forest-950 via-forest-950/75 to-forest-950/20"></div>
+  </div>
+  <div class="shell relative grid min-h-[430px] items-end py-16 sm:min-h-[500px] sm:py-20">
+    <div class="max-w-3xl reveal">
+      <p class="text-xs font-bold tracking-[.2em] text-white/65">{eyebrow}</p>
+      <h1 class="display mt-5 text-4xl sm:text-5xl lg:text-6xl">{title}</h1>
+      <p class="mt-6 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">{description}</p>
+    </div>
+    <span class="sr-only">{imageAlt}</span>
+  </div>
+</section>

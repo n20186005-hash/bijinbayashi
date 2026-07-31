@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="ページが見つかりません" noindex>
+  <section class="relative grid min-h-[72vh] place-items-center overflow-hidden bg-forest-950 px-4 py-20 text-white">
+    <img src="/images/bijinbayashi-winter.webp" alt="" class="absolute inset-0 h-full w-full object-cover opacity-30" width="1400" height="1050" />
+    <div class="absolute inset-0 bg-forest-950/55"></div>
+    <div class="relative max-w-xl text-center">
+      <p class="font-serif text-8xl text-white/20">404</p>
+      <h1 class="display mt-3 text-4xl">森の道を外れたようです</h1>
+      <p class="mt-5 leading-8 text-white/65">お探しのページは移動したか、存在しません。トップページからもう一度お進みください。</p>
+      <a href="/" class="button-secondary mt-8 border-white/25 bg-white text-forest-950">トップへ戻る</a>
+    </div>
+  </section>
+</BaseLayout>

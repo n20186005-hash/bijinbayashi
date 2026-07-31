@@ -1,0 +1,111 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import SectionTitle from "../components/SectionTitle.astro";
+import { site } from "../data/site";
+---
+
+<BaseLayout
+  title="交通・駐車場"
+  description="美人林への車、鉄道、タクシー、路線バスでの行き方、無料駐車場、冬季ルートと装備を詳しく案内。"
+>
+  <PageHero
+    eyebrow="ACCESS & PARKING"
+    title="交通・駐車場"
+    description="松之山の山あいにある美人林へ。通常期と積雪期では入口と駐車方法が変わります。"
+    image="/images/bijinbayashi-landscape.webp"
+  />
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="BY TRANSPORT"
+        title="移動手段別の行き方"
+        description="最も動きやすいのは車です。公共交通では、ほくほく線まつだい駅からタクシーを組み合わせる方法が分かりやすいです。"
+      />
+
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        <article class="card p-7">
+          <span class="tag">車</span>
+          <h2 class="mt-5 font-serif text-2xl">関越道・北陸道方面から</h2>
+          <p class="mt-4 text-sm leading-7 text-slate-600">関越自動車道「塩沢石打IC」から国道353号などを経由し、約50分が目安です。</p>
+          <p class="mt-3 text-sm leading-7 text-slate-600">北陸自動車道方面は「越後川口IC」から約50分が目安。山道では急カーブと狭い区間に注意してください。</p>
+        </article>
+        <article class="card p-7">
+          <span class="tag">鉄道＋タクシー</span>
+          <h2 class="mt-5 font-serif text-2xl">まつだい駅から約15分</h2>
+          <p class="mt-4 text-sm leading-7 text-slate-600">上越新幹線「越後湯沢駅」で北越急行ほくほく線に乗り換え、「まつだい駅」へ。駅からタクシーで約15分です。</p>
+          <p class="mt-3 text-sm leading-7 text-slate-600">帰りの車がつかまりにくい場合があるため、往復または迎車時刻を先に相談すると安心です。</p>
+        </article>
+        <article class="card p-7">
+          <span class="tag">路線バス＋徒歩</span>
+          <h2 class="mt-5 font-serif text-2xl">「堺松」から徒歩約20分</h2>
+          <p class="mt-4 text-sm leading-7 text-slate-600">運行日・本数が限られるため、時刻表を事前に確認してください。「堺松」バス停から美人林までは徒歩約20分です。</p>
+          <p class="mt-3 text-sm leading-7 text-slate-600">積雪期は徒歩ルートの状況が変わるため、この方法は通常期向けです。</p>
+        </article>
+      </div>
+
+      <div class="notice mt-8">
+        所要時間は道路・天候・積雪で大きく変わります。ナビの到着時刻に余裕を持ち、日没前に山道を抜けられる計画を立ててください。
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white/55" id="parking">
+    <div class="shell grid gap-12 lg:grid-cols-[1fr_.9fr] lg:items-center lg:gap-20">
+      <div>
+        <SectionTitle
+          eyebrow="PARKING"
+          title="無料駐車場は約30台"
+          description="通常期は美人林近くの駐車スペースを利用できます。大型車や混雑日は隣接施設の案内に従ってください。"
+        />
+        <dl class="mt-8 divide-y divide-black/10 rounded-2xl border border-black/10 bg-white/80 px-6">
+          <div class="grid gap-1 py-5 sm:grid-cols-[160px_1fr]"><dt class="font-medium">通常期</dt><dd class="text-sm text-slate-600">美人林駐車場／普通車約30台／無料</dd></div>
+          <div class="grid gap-1 py-5 sm:grid-cols-[160px_1fr]"><dt class="font-medium">冬季</dt><dd class="text-sm text-slate-600">美人林側は除雪されないため、森の学校「キョロロ」駐車場を利用</dd></div>
+          <div class="grid gap-1 py-5 sm:grid-cols-[160px_1fr]"><dt class="font-medium">大型車</dt><dd class="text-sm text-slate-600">キョロロ側の駐車場を基本に、現地表示を確認</dd></div>
+          <div class="grid gap-1 py-5 sm:grid-cols-[160px_1fr]"><dt class="font-medium">設備</dt><dd class="text-sm text-slate-600">トイレは隣接施設の開館状況を確認。森の中に売店はありません</dd></div>
+        </dl>
+      </div>
+      <figure class="photo-frame aspect-[4/3]">
+        <img src="/images/bijinbayashi-winter.webp" alt="冬の美人林と積雪" width="1400" height="1050" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="winter">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="WINTER ACCESS"
+        title="冬季は坂下側から。冬用装備を必ず"
+        description="積雪期は堺松側の入口に通行制限がかかることがあります。国道353号の坂下側から向かい、キョロロ駐車場を利用するのが基本です。"
+      />
+      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+        {[
+          ["01", "冬用タイヤ", "スタッドレスタイヤまたはチェーンを準備。四輪駆動でも過信しない。"],
+          ["02", "防水の靴", "長靴やスノーブーツ。踏み抜きや凍結に備え、滑りにくいものを。"],
+          ["03", "明るい時間", "森に照明はありません。除雪状況を確認し、日没前に戻る計画を。"],
+          ["04", "最新情報", "大雪・吹雪・通行止めの可能性があります。出発前に道路情報を確認。"],
+        ].map(([num, title, text]) => (
+          <article class="card p-6">
+            <p class="font-serif text-3xl text-forest-700/35">{num}</p>
+            <h3 class="mt-5 font-serif text-xl">{title}</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">{text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="shell">
+      <SectionTitle eyebrow="LOCATION" title="地図で確認" description={site.address} />
+      <div class="map-frame mt-8">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3182.174003622999!2d138.6197202!3d37.1009753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff5e7cb45fe3cb1%3A0xe52c8c8128ddbff0!2sBijin%20Bayashi%20Forest!5e0!3m2!1sja!2sjp!4v1785469334512!5m2!1sja!2sjp"
+          width="600" height="450" allowfullscreen loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin" title="美人林へのアクセス地図"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

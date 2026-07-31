@@ -1,0 +1,158 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import SectionTitle from "../components/SectionTitle.astro";
+import PlanButton from "../components/PlanButton.astro";
+import { planItems } from "../data/site";
+---
+
+<BaseLayout
+  title="旅のリスト"
+  description="美人林と周辺の行きたい場所を、この端末だけに保存して並べ替えられる旅のリスト。登録不要・サーバー送信なし。"
+>
+  <PageHero
+    eyebrow="MY LOCAL ITINERARY"
+    title="旅のリスト"
+    description="行きたい場所を選び、順番を整えます。リストはこの端末のブラウザだけに保存され、サーバーへ送信されません。"
+    image="/images/bijinbayashi-spring.webp"
+  />
+
+  <section class="section">
+    <div class="shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-16">
+      <div>
+        <div class="flex flex-wrap items-end justify-between gap-5">
+          <SectionTitle eyebrow="SAVED PLACES" title="保存した場所" description="上下ボタンで訪問順を変更できます。" />
+          <button type="button" id="clear-plan" class="button-secondary text-sm">すべて削除</button>
+        </div>
+
+        <div id="plan-empty" class="card mt-8 p-10 text-center">
+          <div class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-forest-100 text-forest-800">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M7 4h10a2 2 0 0 1 2 2v14l-7-4-7 4V6a2 2 0 0 1 2-2Z" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h2 class="mt-5 font-serif text-2xl">まだ場所がありません</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">下の候補から追加するか、周辺グルメ・周辺スポットのページで「旅のリストに追加」を押してください。</p>
+        </div>
+
+        <ol id="plan-list" class="mt-8 grid gap-4" aria-live="polite"></ol>
+
+        <div class="notice mt-8">
+          このリストはブラウザの localStorage に保存されます。別の端末や別のブラウザには同期されず、ブラウザのデータを消去すると削除されます。
+        </div>
+      </div>
+
+      <aside class="lg:sticky lg:top-24 lg:self-start">
+        <div class="rounded-[2rem] bg-forest-950 p-7 text-white sm:p-9">
+          <p class="text-xs font-bold tracking-[.16em] text-white/45">TRAVEL NOTES</p>
+          <h2 class="mt-4 font-serif text-2xl">無理のない順番に</h2>
+          <ul class="mt-6 space-y-4 text-sm leading-7 text-white/68">
+            <li>朝は美人林や棚田など、屋外の景色から。</li>
+            <li>昼食の営業時間を基準に移動を組む。</li>
+            <li>雨天時はキョロロや農舞台を中心に。</li>
+            <li>冬は立ち寄り先を減らし、日没前に戻る。</li>
+          </ul>
+          <a href="/access/" class="button-secondary mt-7 border-white/25 bg-white/10 text-white">交通情報を確認</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section bg-white/55">
+    <div class="shell">
+      <SectionTitle eyebrow="SUGGESTIONS" title="候補から追加" description="気になる場所をタップして、自分の一日を組み立てます。" />
+      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {planItems.map((item) => (
+          <article class="card flex flex-col p-6">
+            <div class="flex items-start justify-between gap-4">
+              <span class="tag">{item.category}</span>
+              <span class="font-serif text-2xl text-forest-700/25">＋</span>
+            </div>
+            <h3 class="mt-5 font-serif text-xl">{item.title}</h3>
+            <p class="mt-3 flex-1 text-sm leading-7 text-slate-600">{item.note}</p>
+            <div class="mt-6"><PlanButton item={item} compact /></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    const PLAN_KEY = "bijinbayashi-itinerary-v1";
+    const list = document.getElementById("plan-list");
+    const empty = document.getElementById("plan-empty");
+    const clearButton = document.getElementById("clear-plan");
+
+    function readPlan() {
+      try {
+        const value = JSON.parse(localStorage.getItem(PLAN_KEY) || "[]");
+        return Array.isArray(value) ? value : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function savePlan(items) {
+      localStorage.setItem(PLAN_KEY, JSON.stringify(items));
+      window.dispatchEvent(new CustomEvent("bijinbayashi:plan-change", { detail: items }));
+      renderPlan();
+    }
+
+    function escapeText(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function renderPlan() {
+      const items = readPlan();
+      if (!list || !empty || !clearButton) return;
+      empty.hidden = items.length > 0;
+      list.hidden = items.length === 0;
+      clearButton.disabled = items.length === 0;
+      clearButton.classList.toggle("opacity-40", items.length === 0);
+      list.innerHTML = items.map((item, index) => `
+        <li class="card grid gap-5 p-5 sm:grid-cols-[44px_1fr_auto] sm:items-center">
+          <span class="grid h-11 w-11 place-items-center rounded-full bg-forest-100 font-serif text-forest-900">${String(index + 1).padStart(2, "0")}</span>
+          <div>
+            <p class="text-xs font-bold tracking-[.12em] text-forest-700">${escapeText(item.category)}</p>
+            <h3 class="mt-1 font-serif text-xl">${escapeText(item.title)}</h3>
+            <p class="mt-1 text-sm text-slate-600">${escapeText(item.note)}</p>
+            <a href="${escapeText(item.href)}" class="mt-2 inline-block text-sm font-bold text-forest-700">案内を見る →</a>
+          </div>
+          <div class="flex gap-2 sm:flex-col">
+            <button type="button" class="button-secondary min-h-9 px-3 py-1 text-xs" data-plan-action="up" data-plan-index="${index}" aria-label="${escapeText(item.title)}を一つ上へ">↑</button>
+            <button type="button" class="button-secondary min-h-9 px-3 py-1 text-xs" data-plan-action="down" data-plan-index="${index}" aria-label="${escapeText(item.title)}を一つ下へ">↓</button>
+            <button type="button" class="button-secondary min-h-9 px-3 py-1 text-xs" data-plan-action="remove" data-plan-index="${index}">削除</button>
+          </div>
+        </li>
+      `).join("");
+    }
+
+    list?.addEventListener("click", (event) => {
+      if (!(event.target instanceof Element)) return;
+      const button = event.target.closest("[data-plan-action]");
+      if (!(button instanceof HTMLElement)) return;
+      const action = button.dataset.planAction;
+      const index = Number(button.dataset.planIndex);
+      const items = readPlan();
+      if (!Number.isInteger(index) || index < 0 || index >= items.length) return;
+      if (action === "remove") items.splice(index, 1);
+      if (action === "up" && index > 0) [items[index - 1], items[index]] = [items[index], items[index - 1]];
+      if (action === "down" && index < items.length - 1) [items[index + 1], items[index]] = [items[index], items[index + 1]];
+      savePlan(items);
+    });
+
+    clearButton?.addEventListener("click", () => {
+      if (readPlan().length === 0) return;
+      if (window.confirm("旅のリストをすべて削除しますか？")) savePlan([]);
+    });
+
+    window.addEventListener("bijinbayashi:plan-change", renderPlan);
+    window.addEventListener("storage", renderPlan);
+    renderPlan();
+  </script>
+</BaseLayout>

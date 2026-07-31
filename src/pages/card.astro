@@ -1,0 +1,329 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import SectionTitle from "../components/SectionTitle.astro";
+---
+
+<BaseLayout
+  title="美人林の記念カード"
+  description="写真や自撮りから、美人林の名前と日付を重ねた記念カードをブラウザ内のCanvasで作成・保存。写真は端末外へ送信しません。"
+>
+  <PageHero
+    eyebrow="LOCAL PHOTO CARD"
+    title="美人林の記念カード"
+    description="撮った写真を、旅の一枚に。すべての処理はこのブラウザ内で行い、写真・文字・完成画像をサーバーへ送信しません。"
+    image="/images/bijinbayashi-pond.webp"
+  />
+
+  <section class="section">
+    <div class="shell">
+      <div class="rounded-2xl border border-forest-700/20 bg-forest-100 p-5 sm:flex sm:items-center sm:justify-between sm:gap-8">
+        <div>
+          <p class="font-bold text-forest-900">写真はお使いの端末だけに保存されます</p>
+          <p class="mt-1 text-sm leading-7 text-forest-800/75">アップロード処理はありません。選んだ写真はCanvasで端末内合成され、ページを閉じると読み込み状態が消えます。</p>
+        </div>
+        <span class="mt-3 inline-flex shrink-0 rounded-full bg-white px-4 py-2 text-xs font-bold text-forest-800 sm:mt-0">LOCAL ONLY</span>
+      </div>
+
+      <div class="mt-10 grid gap-10 xl:grid-cols-[420px_minmax(0,1fr)] xl:items-start">
+        <section class="card p-6 sm:p-8" aria-labelledby="card-settings-title">
+          <h2 id="card-settings-title" class="font-serif text-2xl">カードの設定</h2>
+
+          <fieldset class="mt-7">
+            <legend class="text-sm font-bold">1. 写真を選ぶ</legend>
+            <div class="mt-3 grid grid-cols-3 gap-2">
+              <label class="button-secondary min-h-24 cursor-pointer flex-col rounded-2xl px-2 text-center text-xs">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h3l2-2h6l2 2h3v12H4V7Z"/><circle cx="12" cy="13" r="3.5"/></svg>
+                カメラ
+                <input id="camera-input" class="sr-only" type="file" accept="image/*" capture="environment" />
+              </label>
+              <label class="button-secondary min-h-24 cursor-pointer flex-col rounded-2xl px-2 text-center text-xs">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3"/><path d="M5 20c.8-4 3-6 7-6s6.2 2 7 6"/></svg>
+                自撮り
+                <input id="selfie-input" class="sr-only" type="file" accept="image/*" capture="user" />
+              </label>
+              <label class="button-secondary min-h-24 cursor-pointer flex-col rounded-2xl px-2 text-center text-xs">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m5 17 5-5 3 3 2-2 4 4"/></svg>
+                写真一覧
+                <input id="gallery-input" class="sr-only" type="file" accept="image/*" />
+              </label>
+            </div>
+            <p id="photo-name" class="mt-3 min-h-6 text-xs text-slate-500">写真未選択。森をイメージした背景で作成できます。</p>
+          </fieldset>
+
+          <div class="mt-7 grid gap-5">
+            <label class="grid gap-2 text-sm font-bold">
+              2. サイズ
+              <select id="card-size" class="rounded-xl border border-black/15 bg-white px-4 py-3 font-normal">
+                <option value="square">1:1（正方形）</option>
+                <option value="postcard">はがき縦（約2:3）</option>
+                <option value="story">9:16（縦長）</option>
+              </select>
+            </label>
+
+            <label class="grid gap-2 text-sm font-bold">
+              3. 風景の色
+              <select id="card-style" class="rounded-xl border border-black/15 bg-white px-4 py-3 font-normal">
+                <option value="green">新緑の木漏れ日</option>
+                <option value="snow">雪あかり</option>
+                <option value="autumn">秋霧</option>
+              </select>
+            </label>
+
+            <label class="grid gap-2 text-sm font-bold">
+              場所の名前
+              <input id="card-title" maxlength="24" value="美人林" class="rounded-xl border border-black/15 bg-white px-4 py-3 font-normal" />
+            </label>
+
+            <label class="grid gap-2 text-sm font-bold">
+              日付
+              <input id="card-date" maxlength="32" class="rounded-xl border border-black/15 bg-white px-4 py-3 font-normal" />
+            </label>
+
+            <label class="grid gap-2 text-sm font-bold">
+              ひとこと
+              <input id="card-note" maxlength="40" value="雪が育てた、まっすぐなブナの森。" class="rounded-xl border border-black/15 bg-white px-4 py-3 font-normal" />
+            </label>
+          </div>
+
+          <div class="mt-7 grid grid-cols-2 gap-3">
+            <button id="reset-card" type="button" class="button-secondary">リセット</button>
+            <button id="download-card" type="button" class="button-primary">PNGで保存</button>
+          </div>
+          <p id="card-status" class="mt-4 text-xs leading-6 text-slate-500" aria-live="polite">設定を変えるとプレビューが更新されます。</p>
+        </section>
+
+        <section aria-labelledby="preview-title">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p class="eyebrow">PREVIEW</p>
+              <h2 id="preview-title" class="display mt-3 text-3xl">仕上がりを確認</h2>
+            </div>
+            <p id="preview-size" class="tag">1080 × 1080 px</p>
+          </div>
+          <div class="mt-6 grid min-h-[620px] place-items-center overflow-auto rounded-[2rem] bg-forest-950 p-5 sm:p-10">
+            <canvas id="memory-card" width="1080" height="1080" class="max-h-[760px] max-w-full rounded-xl bg-white shadow-2xl" aria-label="記念カードのプレビュー"></canvas>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm bg-white/55">
+    <div class="narrow">
+      <SectionTitle eyebrow="HOW IT WORKS" title="端末内で完結する仕組み" align="center" />
+      <div class="mt-10 grid gap-5 sm:grid-cols-3">
+        <div class="card p-6 text-center"><p class="font-serif text-3xl text-forest-700/35">01</p><p class="mt-3 font-bold">写真を読み込む</p><p class="mt-2 text-sm text-slate-600">ブラウザが端末内の写真を一時的に表示。</p></div>
+        <div class="card p-6 text-center"><p class="font-serif text-3xl text-forest-700/35">02</p><p class="mt-3 font-bold">Canvasで合成</p><p class="mt-2 text-sm text-slate-600">文字、枠、色をブラウザ内で描画。</p></div>
+        <div class="card p-6 text-center"><p class="font-serif text-3xl text-forest-700/35">03</p><p class="mt-3 font-bold">端末へ保存</p><p class="mt-2 text-sm text-slate-600">完成したPNGを直接ダウンロード。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    const canvas = document.getElementById("memory-card");
+    const ctx = canvas?.getContext("2d");
+    const inputs = ["camera-input", "selfie-input", "gallery-input"].map((id) => document.getElementById(id));
+    const sizeSelect = document.getElementById("card-size");
+    const styleSelect = document.getElementById("card-style");
+    const titleInput = document.getElementById("card-title");
+    const dateInput = document.getElementById("card-date");
+    const noteInput = document.getElementById("card-note");
+    const photoName = document.getElementById("photo-name");
+    const status = document.getElementById("card-status");
+    const sizeLabel = document.getElementById("preview-size");
+    const downloadButton = document.getElementById("download-card");
+    const resetButton = document.getElementById("reset-card");
+    let photo = null;
+    let photoUrl = null;
+
+    const sizes = {
+      square: { width: 1080, height: 1080, label: "1080 × 1080 px" },
+      postcard: { width: 1000, height: 1480, label: "1000 × 1480 px" },
+      story: { width: 1080, height: 1920, label: "1080 × 1920 px" },
+    };
+    const styles = {
+      green: { top: "#9ab89d", bottom: "#102e22", accent: "#e8f0d8", ink: "#ffffff" },
+      snow: { top: "#e6edf0", bottom: "#395261", accent: "#ffffff", ink: "#ffffff" },
+      autumn: { top: "#c39c63", bottom: "#3f2e25", accent: "#f1d7a5", ink: "#ffffff" },
+    };
+
+    function selectedValue(element, fallback) {
+      return element instanceof HTMLSelectElement ? element.value : fallback;
+    }
+    function inputValue(element, fallback) {
+      return element instanceof HTMLInputElement ? element.value.trim() || fallback : fallback;
+    }
+    function coverRect(imageWidth, imageHeight, targetWidth, targetHeight) {
+      const sourceRatio = imageWidth / imageHeight;
+      const targetRatio = targetWidth / targetHeight;
+      if (sourceRatio > targetRatio) {
+        const height = imageHeight;
+        const width = height * targetRatio;
+        return { sx: (imageWidth - width) / 2, sy: 0, sw: width, sh: height };
+      }
+      const width = imageWidth;
+      const height = width / targetRatio;
+      return { sx: 0, sy: (imageHeight - height) / 2, sw: width, sh: height };
+    }
+    function roundRect(context, x, y, width, height, radius) {
+      context.beginPath();
+      context.roundRect(x, y, width, height, radius);
+    }
+    function fitFontSize(context, text, maxWidth, startSize, minSize) {
+      let size = startSize;
+      while (size > minSize) {
+        context.font = `600 ${size}px "Yu Mincho", "Hiragino Mincho ProN", serif`;
+        if (context.measureText(text).width <= maxWidth) break;
+        size -= 2;
+      }
+      return size;
+    }
+    function drawFallbackBackground(width, height, palette) {
+      const gradient = ctx.createLinearGradient(0, 0, 0, height);
+      gradient.addColorStop(0, palette.top);
+      gradient.addColorStop(1, palette.bottom);
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, 0, width, height);
+      ctx.save();
+      ctx.globalAlpha = 0.22;
+      ctx.strokeStyle = palette.accent;
+      ctx.lineWidth = Math.max(5, width * 0.008);
+      for (let i = 0; i < 11; i += 1) {
+        const x = (width / 10) * i + Math.sin(i * 1.7) * width * 0.015;
+        ctx.beginPath();
+        ctx.moveTo(x, height * 0.86);
+        ctx.bezierCurveTo(x - width * 0.03, height * 0.6, x + width * 0.03, height * 0.35, x, -height * 0.04);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+    function drawCard() {
+      if (!canvas || !ctx) return;
+      const size = sizes[selectedValue(sizeSelect, "square")] || sizes.square;
+      const palette = styles[selectedValue(styleSelect, "green")] || styles.green;
+      canvas.width = size.width;
+      canvas.height = size.height;
+      if (sizeLabel) sizeLabel.textContent = size.label;
+
+      if (photo) {
+        const crop = coverRect(photo.naturalWidth, photo.naturalHeight, size.width, size.height);
+        ctx.drawImage(photo, crop.sx, crop.sy, crop.sw, crop.sh, 0, 0, size.width, size.height);
+      } else {
+        drawFallbackBackground(size.width, size.height, palette);
+      }
+
+      const wash = ctx.createLinearGradient(0, 0, 0, size.height);
+      wash.addColorStop(0, "rgba(8, 20, 14, .08)");
+      wash.addColorStop(0.45, "rgba(8, 20, 14, .02)");
+      wash.addColorStop(1, "rgba(8, 20, 14, .84)");
+      ctx.fillStyle = wash;
+      ctx.fillRect(0, 0, size.width, size.height);
+
+      const inset = Math.round(size.width * 0.045);
+      ctx.strokeStyle = "rgba(255,255,255,.72)";
+      ctx.lineWidth = Math.max(2, size.width * 0.003);
+      roundRect(ctx, inset, inset, size.width - inset * 2, size.height - inset * 2, size.width * 0.018);
+      ctx.stroke();
+
+      const title = inputValue(titleInput, "美人林");
+      const date = inputValue(dateInput, new Date().toLocaleDateString("ja-JP"));
+      const note = inputValue(noteInput, "雪が育てた、まっすぐなブナの森。");
+      const left = Math.round(size.width * 0.09);
+      const bottom = Math.round(size.height * 0.09);
+      const maxTextWidth = size.width - left * 2;
+      const titleSize = fitFontSize(ctx, title, maxTextWidth, Math.round(size.width * 0.105), Math.round(size.width * 0.055));
+
+      ctx.fillStyle = palette.ink;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "alphabetic";
+      ctx.font = `600 ${titleSize}px "Yu Mincho", "Hiragino Mincho ProN", serif`;
+      ctx.fillText(title, left, size.height - bottom - size.width * 0.12);
+
+      ctx.fillStyle = palette.accent;
+      ctx.fillRect(left, size.height - bottom - size.width * 0.083, Math.min(size.width * 0.18, ctx.measureText(title).width * 0.6), Math.max(3, size.width * 0.004));
+
+      ctx.fillStyle = "rgba(255,255,255,.92)";
+      ctx.font = `500 ${Math.round(size.width * 0.026)}px "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif`;
+      ctx.fillText(note, left, size.height - bottom - size.width * 0.035, maxTextWidth);
+
+      ctx.fillStyle = "rgba(255,255,255,.68)";
+      ctx.font = `600 ${Math.round(size.width * 0.019)}px "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif`;
+      ctx.letterSpacing = `${Math.round(size.width * 0.004)}px`;
+      ctx.fillText(`${date}  ·  MATSUNOYAMA, NIIGATA`, left, size.height - bottom);
+      ctx.letterSpacing = "0px";
+    }
+
+    async function loadFile(file) {
+      if (!file || !file.type.startsWith("image/")) {
+        if (status) status.textContent = "画像ファイルを選んでください。";
+        return;
+      }
+      if (file.size > 25 * 1024 * 1024) {
+        if (status) status.textContent = "25MB以下の写真を選んでください。";
+        return;
+      }
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      photoUrl = URL.createObjectURL(file);
+      const image = new Image();
+      image.onload = () => {
+        photo = image;
+        if (photoName) photoName.textContent = `選択中：${file.name}`;
+        if (status) status.textContent = "写真を端末内で読み込みました。サーバーには送信していません。";
+        drawCard();
+      };
+      image.onerror = () => {
+        if (status) status.textContent = "写真を読み込めませんでした。別の画像をお試しください。";
+      };
+      image.src = photoUrl;
+    }
+
+    inputs.forEach((input) => {
+      input?.addEventListener("change", () => {
+        if (input instanceof HTMLInputElement) loadFile(input.files?.[0]);
+      });
+    });
+    [sizeSelect, styleSelect, titleInput, dateInput, noteInput].forEach((element) => {
+      element?.addEventListener("input", drawCard);
+      element?.addEventListener("change", drawCard);
+    });
+
+    downloadButton?.addEventListener("click", () => {
+      if (!canvas) return;
+      drawCard();
+      canvas.toBlob((blob) => {
+        if (!blob) {
+          if (status) status.textContent = "画像を生成できませんでした。";
+          return;
+        }
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.download = `bijinbayashi-${new Date().toISOString().slice(0, 10)}.png`;
+        anchor.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        if (status) status.textContent = "完成したカードを端末へ保存しました。";
+      }, "image/png");
+    });
+
+    resetButton?.addEventListener("click", () => {
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      photoUrl = null;
+      photo = null;
+      inputs.forEach((input) => { if (input instanceof HTMLInputElement) input.value = ""; });
+      if (sizeSelect instanceof HTMLSelectElement) sizeSelect.value = "square";
+      if (styleSelect instanceof HTMLSelectElement) styleSelect.value = "green";
+      if (titleInput instanceof HTMLInputElement) titleInput.value = "美人林";
+      if (dateInput instanceof HTMLInputElement) dateInput.value = new Date().toLocaleDateString("ja-JP", { year: "numeric", month: "long", day: "numeric" });
+      if (noteInput instanceof HTMLInputElement) noteInput.value = "雪が育てた、まっすぐなブナの森。";
+      if (photoName) photoName.textContent = "写真未選択。森をイメージした背景で作成できます。";
+      if (status) status.textContent = "設定をリセットしました。";
+      drawCard();
+    });
+
+    if (dateInput instanceof HTMLInputElement) {
+      dateInput.value = new Date().toLocaleDateString("ja-JP", { year: "numeric", month: "long", day: "numeric" });
+    }
+    drawCard();
+  </script>
+</BaseLayout>

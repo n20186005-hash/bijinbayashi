@@ -1,0 +1,124 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { site } from "../data/site";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+}
+
+const {
+  title = site.name,
+  description = site.description,
+  image = "/images/og.jpg",
+  jsonLd,
+  noindex = false,
+} = Astro.props;
+
+const pageTitle = title === site.name ? `${site.name}｜松之山のブナ林 非公式ガイド` : `${title}｜${site.name}`;
+const base = Astro.site ?? Astro.url.origin;
+const canonical = new URL(Astro.url.pathname, base).toString();
+const ogImage = new URL(image, base).toString();
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#173126" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="美人林ガイド" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>{pageTitle}</title>
+
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4}`}></script>
+    <script is:inline define:vars={{ ga4: site.ga4 }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', ga4, { anonymize_ip: true });
+    </script>
+    {jsonLd && <JsonLd data={jsonLd} />}
+  </head>
+  <body>
+    <a href="#main" class="skip-link">本文へ移動</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+
+    <script is:inline>
+      const STORAGE_KEY = "bijinbayashi-itinerary-v1";
+
+      function readItems() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+          return Array.isArray(parsed) ? parsed : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function writeItems(items) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+        window.dispatchEvent(new CustomEvent("bijinbayashi:plan-change", { detail: items }));
+      }
+
+      function refreshPlanUi() {
+        const items = readItems();
+        const ids = new Set(items.map((item) => item.id));
+        document.querySelectorAll("[data-plan-count]").forEach((node) => {
+          node.textContent = String(items.length);
+        });
+        document.querySelectorAll("[data-plan-add]").forEach((button) => {
+          const active = ids.has(button.dataset.planId);
+          button.setAttribute("aria-pressed", String(active));
+          const label = button.querySelector("[data-plan-label]");
+          if (label) label.textContent = active ? "リストに追加済み" : "旅のリストに追加";
+        });
+      }
+
+      document.addEventListener("click", (event) => {
+        if (!(event.target instanceof Element)) return;
+        const button = event.target.closest("[data-plan-add]");
+        if (!(button instanceof HTMLElement)) return;
+        const item = {
+          id: button.dataset.planId,
+          title: button.dataset.planTitle,
+          category: button.dataset.planCategory,
+          note: button.dataset.planNote,
+          href: button.dataset.planHref,
+        };
+        const items = readItems();
+        const index = items.findIndex((saved) => saved.id === item.id);
+        if (index >= 0) items.splice(index, 1);
+        else items.push(item);
+        writeItems(items);
+        refreshPlanUi();
+      });
+
+      window.addEventListener("storage", refreshPlanUi);
+      window.addEventListener("bijinbayashi:plan-change", refreshPlanUi);
+      refreshPlanUi();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import SectionTitle from "../components/SectionTitle.astro";
+import PlanButton from "../components/PlanButton.astro";
+import { planItems } from "../data/site";
+
+const nearbyIds = ["kyororo", "matsunoyama-onsen", "hoshitoge", "nobutai", "kiyotsukyo"];
+const nearby = planItems.filter((item) => nearbyIds.includes(item.id));
+const meta = {
+  kyororo: { id: "kyororo", label: "隣接", title: "森の学校「キョロロ」", text: "美人林に隣接する自然科学館。昆虫、野鳥、雪国の生態系を展示と体験から学べます。悪天候時にも組み込みやすい場所です。", duration: "60〜90分" },
+  "matsunoyama-onsen": { id: "onsen", label: "車で移動", title: "松之山温泉", text: "日本三大薬湯の一つとして知られる温泉地。森歩きのあとに日帰り入浴や宿泊を組み合わせると、移動に余裕が生まれます。", duration: "60分〜1泊" },
+  hoshitoge: { id: "hoshitoge", label: "棚田景観", title: "星峠の棚田", text: "大小約200枚の田が斜面に広がる景観。春や晩秋の水鏡、条件が合えば雲海も見られます。農地に入らず観賞場所から見学します。", duration: "30〜60分" },
+  nobutai: { id: "nobutai", label: "まつだい駅前", title: "まつだい「農舞台」", text: "里山と現代美術をつなぐ拠点。屋内作品と周辺のフィールド作品、里山食堂を合わせて巡れます。", duration: "60〜120分" },
+  kiyotsukyo: { id: "kiyotsukyo", label: "渓谷・アート", title: "清津峡／Tunnel of Light", text: "日本三大峡谷の一つとされる清津峡を、トンネル内のアート空間から観賞します。繁忙期は事前予約制の日があるため確認が必要です。", duration: "60〜90分" },
+} as const;
+---
+
+<BaseLayout
+  title="周辺スポット"
+  description="美人林と一緒に巡りたいキョロロ、松之山温泉、星峠の棚田、農舞台、清津峡を紹介。"
+>
+  <PageHero
+    eyebrow="AROUND BIJIN BAYASHI"
+    title="周辺スポット"
+    description="森だけで帰らず、温泉、棚田、自然科学、現代美術へ。松之山・まつだいの一日をつなぎます。"
+    image="/images/bijinbayashi-landscape.webp"
+  />
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="NEARBY PLACES"
+        title="美人林から、もう一歩先へ"
+        description="移動時間は天候と道路状況で変わります。特に冬は立ち寄り先を絞り、日没と積雪を考慮してください。"
+      />
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        {nearby.map((item, index) => {
+          const details = meta[item.id as keyof typeof meta];
+          return (
+            <article id={details.id} class:list={["card overflow-hidden", index === 0 && "md:col-span-2"]}>
+              <div class:list={["grid", index === 0 ? "lg:grid-cols-[.8fr_1.2fr]" : ""]}>
+                <div class:list={["relative min-h-64 overflow-hidden", index === 0 ? "lg:min-h-[420px]" : ""]}>
+                  <img
+                    src={index === 0 ? "/images/bijinbayashi-pond.webp" : index === 1 ? "/images/bijinbayashi-winter.webp" : index === 2 ? "/images/bijinbayashi-landscape.webp" : "/images/bijinbayashi-spring.webp"}
+                    alt="松之山・十日町の里山風景"
+                    class="absolute inset-0 h-full w-full object-cover"
+                    width="1400" height="1050" loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent"></div>
+                  <span class="absolute bottom-5 left-5 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-forest-900">{details.label}</span>
+                </div>
+                <div class="p-7 sm:p-9">
+                  <p class="text-xs font-bold tracking-[.16em] text-forest-700">STAY {details.duration}</p>
+                  <h2 class="mt-3 font-serif text-2xl sm:text-3xl">{details.title}</h2>
+                  <p class="mt-5 text-sm leading-8 text-slate-600">{details.text}</p>
+                  <div class="mt-7"><PlanButton item={item} compact /></div>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-forest-950 text-white">
+    <div class="shell">
+      <header class="max-w-3xl">
+        <p class="text-xs font-bold tracking-[.18em] text-white/45">ROUTE IDEAS</p>
+        <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl">過ごし方から選ぶモデルコース</h2>
+      </header>
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
+          <p class="text-xs tracking-[.16em] text-white/45">3 HOURS</p>
+          <h3 class="mt-4 font-serif text-2xl">森と自然科学</h3>
+          <p class="mt-5 text-sm leading-8 text-white/65">美人林 40分 → キョロロ 90分 → 周辺で昼食。移動が少なく、雨の日や子ども連れにも組みやすいコース。</p>
+        </article>
+        <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
+          <p class="text-xs tracking-[.16em] text-white/45">1 DAY</p>
+          <h3 class="mt-4 font-serif text-2xl">森・棚田・温泉</h3>
+          <p class="mt-5 text-sm leading-8 text-white/65">美人林 → 松之山で昼食 → 星峠の棚田 → 松之山温泉。車で里山景観をつなぐ定番の一日。</p>
+        </article>
+        <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
+          <p class="text-xs tracking-[.16em] text-white/45">ART DAY</p>
+          <h3 class="mt-4 font-serif text-2xl">森と大地の芸術</h3>
+          <p class="mt-5 text-sm leading-8 text-white/65">美人林 → 農舞台・里山食堂 → 清津峡。施設の予約・休館日を先に確認し、移動時間に余裕を。</p>
+        </article>
+      </div>
+      <a href="/plan/" class="button-secondary mt-9 border-white/25 bg-white/10 text-white">自分の旅のリストをつくる</a>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="narrow text-center">
+      <p class="eyebrow justify-center">A NOTE FOR VISITORS</p>
+      <h2 class="display mt-4 text-3xl sm:text-4xl">里山は、暮らしと農業の場所です</h2>
+      <p class="lead mt-6">棚田や集落の道は観光施設だけの空間ではありません。私有地・農地に入らず、路上駐車を避け、住民の生活と作業を優先して訪ねてください。</p>
+    </div>
+  </section>
+</BaseLayout>

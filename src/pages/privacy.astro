@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+---
+
+<BaseLayout
+  title="プライバシー"
+  description="美人林ガイドにおけるlocalStorage、記念カード、Google Analytics 4、Googleマップ埋め込みの取り扱い。"
+>
+  <PageHero
+    eyebrow="PRIVACY"
+    title="プライバシー"
+    description="旅のリストと記念カードは端末内で処理します。外部サービスを利用する箇所も、ここで明確に説明します。"
+    image="/images/bijinbayashi-pond.webp"
+  />
+
+  <section class="section">
+    <article class="narrow prose-jp">
+      <p class="text-sm text-slate-500">最終更新：2026年7月31日</p>
+
+      <h2>旅のリスト</h2>
+      <p>
+        「旅のリスト」に追加した場所は、利用中のブラウザの localStorage にのみ保存されます。アカウント登録、クラウド同期、サーバーへの送信は行いません。別の端末・ブラウザには共有されず、ブラウザのサイトデータを削除するとリストも消去されます。
+      </p>
+
+      <h2>記念カードと写真</h2>
+      <p>
+        カメラ、自撮り、写真一覧から選んだ画像は、ブラウザ内の Canvas を使って合成します。写真、入力した文字、完成した画像を本サイトのサーバーへアップロード・保存・送信する処理はありません。選択した写真の一時URLはページ内だけで使われ、ページを閉じると失われます。
+      </p>
+
+      <h2>アクセス解析</h2>
+      <p>
+        本サイトは、閲覧状況の把握と改善のため Google Analytics 4 を利用します。ページ閲覧、端末・ブラウザの一般的な情報などが Google に送信される場合があります。写真の内容や旅のリストの中身を Google Analytics に送信する実装はありません。
+      </p>
+
+      <h2>Googleマップ</h2>
+      <p>
+        交通案内ページなどに Google マップを埋め込んでいます。地図を表示すると、Google が利用者のIPアドレスやブラウザ情報などを受け取る場合があります。これは Google のサービス上で処理されます。
+      </p>
+
+      <h2>Cookieとブラウザ設定</h2>
+      <p>
+        アクセス解析や埋め込み地図によりCookie等が利用されることがあります。ブラウザの設定、追跡防止機能、広告・解析のオプトアウト機能を使って制限できます。ただし一部を無効にすると地図などが正しく表示されない場合があります。
+      </p>
+
+      <h2>お問い合わせについて</h2>
+      <p>
+        本サイトには問い合わせフォーム、会員機能、コメント機能はありません。本サイトは非公式ガイドであり、現地の施設、道路、忘れ物、予約に関する連絡は受け付けていません。
+      </p>
+    </article>
+  </section>
+</BaseLayout>

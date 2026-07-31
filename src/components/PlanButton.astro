@@ -1,0 +1,27 @@
+---
+import type { PlanItem } from "../data/site";
+
+interface Props {
+  item: PlanItem;
+  compact?: boolean;
+}
+
+const { item, compact = false } = Astro.props;
+---
+
+<button
+  type="button"
+  class:list={["button-secondary", compact ? "min-h-10 px-4 py-2 text-sm" : ""]}
+  data-plan-add
+  data-plan-id={item.id}
+  data-plan-title={item.title}
+  data-plan-category={item.category}
+  data-plan-note={item.note}
+  data-plan-href={item.href}
+  aria-pressed="false"
+>
+  <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8">
+    <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+  </svg>
+  <span data-plan-label>旅のリストに追加</span>
+</button>

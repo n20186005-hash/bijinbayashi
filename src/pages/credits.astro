@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+---
+
+<BaseLayout
+  title="写真・情報源"
+  description="美人林ガイドで使用する写真の作者・ライセンスと、所在地・交通・季節・評価などの情報源。"
+>
+  <PageHero
+    eyebrow="CREDITS & SOURCES"
+    title="写真・情報源"
+    description="写真の作者とライセンス、観光情報の確認元を記録しています。"
+    image="/images/bijinbayashi-spring.webp"
+  />
+
+  <section class="section">
+    <div class="shell grid gap-14 lg:grid-cols-2 lg:gap-20">
+      <section>
+        <h2 class="display text-3xl sm:text-4xl">写真クレジット</h2>
+        <p class="lead mt-5">すべて実在する美人林の写真をプロジェクト内に保存し、表示用にリサイズ・圧縮しています。</p>
+        <div class="mt-8 grid gap-5">
+          <article class="card overflow-hidden">
+            <img src="/images/bijinbayashi-winter.webp" alt="冬の美人林" class="aspect-[16/8] w-full object-cover" width="1400" height="1050" loading="lazy" />
+            <div class="p-6 text-sm leading-7 text-slate-600">
+              <p class="font-serif text-xl text-slate-900">Find47 Niigata - Bijinbayashi</p>
+              <p class="mt-2">撮影：Yasuyuki Kawano／CC BY 4.0</p>
+              <p class="mt-3"><a class="font-bold text-forest-700 underline decoration-forest-700/30 underline-offset-4" href="https://commons.wikimedia.org/wiki/File:Find47_Niigata-Bijinbayashi-m.jpg" rel="license noreferrer">Wikimedia Commonsで原典を見る</a></p>
+            </div>
+          </article>
+          <article class="card p-6 text-sm leading-7 text-slate-600">
+            <p class="font-serif text-xl text-slate-900">Bijinbayashi means beautiful forest</p>
+            <p class="mt-2">撮影：Nihongo1234／CC BY-SA 4.0</p>
+            <p class="mt-3"><a class="font-bold text-forest-700 underline decoration-forest-700/30 underline-offset-4" href="https://commons.wikimedia.org/wiki/File:Bijinbayashi_means_beautiful_forest.jpg" rel="license noreferrer">Wikimedia Commonsで原典を見る</a></p>
+          </article>
+          <article class="card p-6 text-sm leading-7 text-slate-600">
+            <p class="font-serif text-xl text-slate-900">美人林の春</p>
+            <p class="mt-2">撮影：nick_echigo／CC BY 3.0</p>
+            <p class="mt-3"><a class="font-bold text-forest-700 underline decoration-forest-700/30 underline-offset-4" href="https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E4%BA%BA%E6%9E%97%E3%81%AE%E6%98%A5_-_panoramio.jpg" rel="license noreferrer">Wikimedia Commonsで原典を見る</a></p>
+          </article>
+          <article class="card p-6 text-sm leading-7 text-slate-600">
+            <p class="font-serif text-xl text-slate-900">Matsunoyamamatsuguchi, Tokamachi</p>
+            <p class="mt-2">撮影：Fumihiko Ueno／CC BY 3.0</p>
+            <p class="mt-3"><a class="font-bold text-forest-700 underline decoration-forest-700/30 underline-offset-4" href="https://commons.wikimedia.org/wiki/File:Matsunoyamamatsuguchi,_Tokamachi,_Niigata_Prefecture_942-1411,_Japan_-_panoramio.jpg" rel="license noreferrer">Wikimedia Commonsで原典を見る</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="display text-3xl sm:text-4xl">観光情報の確認元</h2>
+        <p class="lead mt-5">所在地、交通、駐車場、季節、周辺施設は主に公的・公式情報を基に整理しています。</p>
+        <div class="mt-8 card p-7">
+          <ul class="space-y-5 text-sm leading-7 text-slate-600">
+            <li><strong class="text-slate-900">十日町市観光協会：</strong>所在地、車・鉄道・バスのアクセス、冬季の進入方向、駐車場、季節情報。</li>
+            <li><strong class="text-slate-900">新潟県観光・ロケーション情報：</strong>駐車可能台数、現地連絡先。</li>
+            <li><strong class="text-slate-900">森の学校「キョロロ」：</strong>隣接施設の概要。</li>
+            <li><strong class="text-slate-900">大地の芸術祭・各施設公式案内：</strong>農舞台、里山食堂、清津峡などの概要。</li>
+            <li><strong class="text-slate-900">じゃらん：</strong>参考評価 4.2 / 5、187件（2026年7月確認）。評価は第三者サイト上の数値であり、本サイト独自の評価ではありません。</li>
+          </ul>
+        </div>
+        <div class="notice mt-6">
+          営業時間、料金、道路規制、交通ダイヤ、予約条件は変わることがあります。訪問直前は各公式案内の最新情報を優先してください。
+        </div>
+
+        <h2 class="display mt-14 text-3xl">ライセンス表記</h2>
+        <div class="mt-6 card p-7 text-sm leading-7 text-slate-600">
+          <p>CC BY 4.0、CC BY-SA 4.0、CC BY 3.0の画像は、各ライセンス条件に従い、ウェブ表示向けのリサイズ・圧縮・トリミングを行っています。</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a class="tag hover:border-forest-700" href="https://creativecommons.org/licenses/by/4.0/" rel="license noreferrer">CC BY 4.0</a>
+            <a class="tag hover:border-forest-700" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noreferrer">CC BY-SA 4.0</a>
+            <a class="tag hover:border-forest-700" href="https://creativecommons.org/licenses/by/3.0/" rel="license noreferrer">CC BY 3.0</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
