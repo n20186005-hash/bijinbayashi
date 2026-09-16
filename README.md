@@ -15,6 +15,15 @@
 - 纪念卡：相机 / 自拍 / 相册、1:1 / 明信片竖版 / 9:16、三种视觉风格、可编辑地点名/日期/文案、Canvas 本地合成并下载 PNG。
 - `robots.txt`、`sitemap.xml`、OG、canonical、404、图片授权页、隐私页。
 - Cloudflare Worker 资产部署配置：`wrangler.jsonc`。
+- 天气模块：松之山当前天气 + 7 日预报与「今天是否需要带伞」提示；构建时在服务端取数并写入静态 HTML，浏览器端再取最新值并做短时本地缓存。
+- 季度游览策略表：气象 / 水与水量 / 野生动物 / 散策提示 / 建议装备，共四季。
+- 按人群定制路线：亲子家庭 / 摄影自然 / 低体力无障碍。
+- 通用游览路线：半日 / 全日。
+- 访客服务与周边设施：卫生间 / 停车 / 餐饮 / 住宿 / 商超 / 加油充电，仅说明类型、不推荐具体商户。
+- 交通攻略：自驾 / 铁路＋出租车 / 路線巴士 / 出租车专节（叫车、费用、往返预约、冬季）/ 机场出发。
+- 深度科普内容：名称由来、历史年表、森林解读、ブナ 与雪国生活、松之山土地背景、保全与访客责任、常见误解。
+- Google 地图用户评价区块：4.1 / 2,311，同步时间 2026 年 9 月，页面展示并注明来源与版权；JSON-LD 不含评价数据。
+- PWA：Web App Manifest、应用图标、Service Worker（应用壳缓存，天气接口不缓存）。
 
 ## 锁定版本
 
@@ -78,9 +87,18 @@ PUBLIC_SITE_URL=https://你的域名.example pnpm deploy
 
 Cloudflare Dashboard 中为 `bijinbayashi-guide` Worker 绑定自定义域名即可。该站是纯静态输出，因此不需要 `@astrojs/cloudflare` 运行时适配器。
 
+## 上传与忽略
+
+手动部署时**只上传构建产物 `dist/` 目录**，源码与依赖不进入部署包：
+
+- 不上传：`src/`、`public/`（构建时会被拷贝进 `dist/`）、`node_modules/`、`.astro/`、`.wrangler/`、构建配置、`.env*`、编辑器与系统临时文件。
+- 需要上传：`dist/` 内的全部静态产物（HTML / CSS / JS / 图片 / `sw.js` / `site.webmanifest` / `robots.txt` / `sitemap.xml`）。
+
+忽略规则集中维护在 `.gitignore`。Workers Static Assets 只读取 `wrangler.jsonc` 中 `assets.directory` 指定的 `./dist/`，因此只要构建产物正确，源码目录无需出现在部署内容中。
+
 ## 内容维护
 
-- 景点基本数据与 FAQ：`src/data/site.ts`
+- 景点基本数据、FAQ、季节策略、人群路线、通用路线、设施、历史与名称由来：`src/data/site.ts`
 - 页面：`src/pages/`
 - 全局样式：`src/styles/global.css`
 - GA4：`src/layouts/BaseLayout.astro`

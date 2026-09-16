@@ -37,6 +37,7 @@ const ogImage = new URL(image, base).toString();
     <meta name="generator" content={Astro.generator} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
@@ -119,6 +120,14 @@ const ogImage = new URL(image, base).toString();
       window.addEventListener("storage", refreshPlanUi);
       window.addEventListener("bijinbayashi:plan-change", refreshPlanUi);
       refreshPlanUi();
+    </script>
+
+    <script is:inline>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/sw.js").catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

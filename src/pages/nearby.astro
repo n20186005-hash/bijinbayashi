@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
 import SectionTitle from "../components/SectionTitle.astro";
 import PlanButton from "../components/PlanButton.astro";
-import { planItems } from "../data/site";
+import { planItems, audienceRoutes } from "../data/site";
 
 const nearbyIds = ["kyororo", "matsunoyama-onsen", "hoshitoge", "nobutai", "kiyotsukyo"];
 const nearby = planItems.filter((item) => nearbyIds.includes(item.id));
@@ -17,7 +17,7 @@ const meta = {
 ---
 
 <BaseLayout
-  title="周辺スポット"
+  title="美人林周辺スポット｜清津峡・松之山温泉・星峠の棚田"
   description="美人林と一緒に巡りたいキョロロ、松之山温泉、星峠の棚田、農舞台、清津峡を紹介。"
 >
   <PageHero
@@ -88,6 +88,35 @@ const meta = {
         </article>
       </div>
       <a href="/plan/" class="button-secondary mt-9 border-white/25 bg-white/10 text-white">自分の旅のリストをつくる</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="BY TRAVEL STYLE"
+        title="旅のスタイルから選ぶ"
+        description="同行者の構成やペースに合わせて、無理のない組み方を選べます。"
+      />
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        {audienceRoutes.map((route) => (
+          <article class="card overflow-hidden">
+            <div class="flex items-center justify-between gap-4 border-b border-black/10 bg-forest-100 px-7 py-5">
+              <h2 class="font-serif text-2xl">{route.title}</h2>
+              <span class="tag">{route.time}</span>
+            </div>
+            <div class="p-7">
+              <p class="text-xs font-bold tracking-[.14em] text-forest-700">{route.label}</p>
+              <p class="mt-4 text-sm leading-8 text-slate-600">{route.text}</p>
+              <ul class="mt-6 space-y-3 border-t border-black/10 pt-6 text-sm text-slate-600">
+                {route.points.map((point) => (
+                  <li class="flex gap-3"><span class="mt-1 text-forest-700">・</span><span>{point}</span></li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
 

@@ -3,14 +3,24 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
 import SectionTitle from "../components/SectionTitle.astro";
 import PlanButton from "../components/PlanButton.astro";
-import { planItems } from "../data/site";
+import {
+  planItems,
+  generalRoutes,
+  nameOrigin,
+  historyTimeline,
+  forestStories,
+  beechCulture,
+  aboutMatsunoyama,
+  misconceptions,
+  conservation,
+} from "../data/site";
 
 const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
 ---
 
 <BaseLayout
-  title="見どころ・季節・料金"
-  description="美人林の歴史、ブナ林の特徴、見頃、入場料、散策時間、服装とマナーをまとめた訪問ガイド。"
+  title="美人林の見どころ・季節・料金｜入場無料・所要時間"
+  description="美人林の歴史、ブナ林の特徴、見頃の時期、入場料（無料）、散策時間、服装とマナーをまとめた訪問ガイド。"
 >
   <PageHero
     eyebrow="FOREST GUIDE"
@@ -119,6 +129,208 @@ const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
         </div>
         <a href="/access/" class="button-primary w-full">交通・駐車場を確認</a>
       </aside>
+    </div>
+  </section>
+
+  <section class="section bg-white/55" id="name">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="THE NAME"
+        title="「美人林」という名前"
+        description="通称として広まった呼び名には、この森の成り立ちがそのまま表れています。"
+      />
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        {nameOrigin.map((item) => (
+          <article class="card p-7">
+            <span class="tag">{item.label}</span>
+            <p class="mt-5 text-sm leading-8 text-slate-600">{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="HISTORY"
+        title="なりたちと歴史"
+        description="伐採から回復へ。人の営みとブナの再生が重なって、今の森があります。"
+      />
+      <ol class="mt-12 space-y-5">
+        {historyTimeline.map((row) => (
+          <li class="card grid gap-4 p-7 sm:grid-cols-[170px_1fr] sm:gap-8">
+            <p class="font-serif text-lg text-forest-700">{row.era}</p>
+            <div>
+              <h3 class="font-serif text-2xl">{row.title}</h3>
+              <p class="mt-3 text-sm leading-8 text-slate-600">{row.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p class="notice mt-8">
+        年代は各種の案内や記録に基づく一般的な記述であり、資料によって表現が異なる場合があります。確定した一次資料が確認できない事項は「伝えられている」として扱っています。
+      </p>
+    </div>
+  </section>
+
+  <section class="section bg-white/55">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="READING THE FOREST"
+        title="この森の読み解き"
+        description="古い伝説として語り継がれた物語ではなく、風景そのものから読み取れる背景を紹介します。"
+      />
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        {forestStories.map((story) => (
+          <article class="card p-7">
+            <h3 class="font-serif text-2xl">{story.title}</h3>
+            <p class="mt-4 text-sm leading-8 text-slate-600">{story.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="BEECH & LIFE"
+        title="ブナと雪国の暮らし"
+        description="ブナは、燃料でもあり、食料でもあり、土をつくる材料でもありました。森と人の関係をたどります。"
+      />
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        {beechCulture.map((item) => (
+          <article class="card p-7">
+            <h3 class="font-serif text-2xl">{item.title}</h3>
+            <p class="mt-4 text-sm leading-8 text-slate-600">{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white/55">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="THE LAND"
+        title="この土地、松之山"
+        description="美人林を理解するには、周囲の里山と雪の暮らしを知ることが近道です。"
+      />
+      <div class="mt-12 grid gap-5 lg:grid-cols-3">
+        {aboutMatsunoyama.map((item) => (
+          <article class="card p-7">
+            <h3 class="font-serif text-2xl">{item.title}</h3>
+            <p class="mt-4 text-sm leading-8 text-slate-600">{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="COMMON MISCONCEPTIONS"
+        title="よくある誤解"
+        description="訪問前に知っておくと、現地での戸惑いが少なくなります。"
+      />
+      <div class="mt-12 grid gap-5 md:grid-cols-2">
+        {misconceptions.map((item) => (
+          <article class="card p-7">
+            <h3 class="font-serif text-xl">{item.q}</h3>
+            <p class="mt-4 text-sm leading-8 text-slate-600">{item.a}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white/55">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="NATURE & SCIENCE"
+        title="美人林を支える森のしくみ"
+        description="なぜここに、まっすぐなブナがそろって立つのか。雪国ならではの自然の働きを紐解きます。"
+      />
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <article class="card p-7">
+          <p class="text-xs font-bold tracking-[.14em] text-forest-700">SNOW & TREE</p>
+          <h2 class="mt-3 font-serif text-2xl">雪が育てた幹</h2>
+          <p class="mt-4 text-sm leading-8 text-slate-600">ブナは本来より標高の高い場所の樹木ですが、美人林は標高約300mの里山にあります。冬の深い積雪が根を守り、細く端正な樹形を育てました。豪雪は「害」ではなく、この森の形を決める条件のひとつです。</p>
+        </article>
+        <article class="card p-7">
+          <p class="text-xs font-bold tracking-[.14em] text-forest-700">WATER & SOIL</p>
+          <h2 class="mt-3 font-serif text-2xl">水と土の循環</h2>
+          <p class="mt-4 text-sm leading-8 text-slate-600">ブナ林は「森の貯水池」とも言われます。雪解けや雨をゆっくり土に染み込ませ、川や田んぼへ安定した水を届けます。里山と農業は、この水の循環でつながっています。</p>
+        </article>
+        <article class="card p-7">
+          <p class="text-xs font-bold tracking-[.14em] text-forest-700">WILDLIFE</p>
+          <h2 class="mt-3 font-serif text-2xl">生きものの居場所</h2>
+          <p class="mt-4 text-sm leading-8 text-slate-600">森には野鳥や小動物、昆虫、きのこ類などが暮らしています。彼らの姿を楽しみながらも、えさやりや巣の付近への立ち入りは避け、見守る距離を保ちましょう。</p>
+        </article>
+      </div>
+
+      <h2 class="display mt-16 text-3xl sm:text-4xl">訪問者の責任</h2>
+      <p class="mt-5 max-w-3xl leading-8 text-slate-600">
+        美人林は保全活動によって守られている、暮らしと農業の場でもあります。美しい景観を次の世代へ手渡すため、以下の視点を散策の基本にしてください。
+      </p>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          ["歩く", "踏み固められた遊歩道だけを歩き、根や若木を傷めない。"],
+          ["持ち帰る", "植物・落ち葉・昆虫は持たず、ごみも持ち帰る。"],
+          ["静める", "大きな音やドローンで、野鳥や周囲の静けさを乱さない。"],
+          ["支える", "地域のルールと道路・積雪情報を尊重し、無理な訪問を避ける。"],
+        ].map(([title, text]) => (
+          <div class="card p-6"><p class="font-serif text-xl">{title}</p><p class="mt-3 text-sm leading-7 text-slate-600">{text}</p></div>
+        ))}
+      </div>
+
+      <p class="notice mt-8">
+        この一帯は山あいの自然環境であり、ツキノワグマなどの野生動物の生息地でもあります。早朝や夕方の単独行動は避け、音の出るものを携行するなど、最新の出没情報とあわせて備えてください。
+      </p>
+
+      <h3 class="display mt-16 text-2xl sm:text-3xl">保全のために来訪者ができること</h3>
+      <div class="mt-8 grid gap-5 lg:grid-cols-3">
+        {conservation.map((item) => (
+          <article class="card p-7">
+            <h4 class="font-serif text-xl">{item.title}</h4>
+            <p class="mt-3 text-sm leading-7 text-slate-600">{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <SectionTitle
+        eyebrow="MODEL COURSES"
+        title="おすすめの回り方（半日／一日）"
+        description="滞在時間と移動の組み方の目安。天候や季節で立ち寄り先を調整してください。"
+      />
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+        {generalRoutes.map((route) => (
+          <article class="card overflow-hidden">
+            <div class="flex items-center justify-between gap-4 border-b border-black/10 bg-forest-100 px-7 py-5">
+              <h2 class="font-serif text-2xl">{route.label}</h2>
+              <span class="tag">{route.time}</span>
+            </div>
+            <ol class="divide-y divide-black/10">
+              {route.steps.map(([place, activity], i) => (
+                <li class="flex items-center gap-4 px-7 py-4">
+                  <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-forest-900 font-serif text-sm text-white">{i + 1}</span>
+                  <div><p class="font-medium">{place}</p><p class="text-sm text-slate-500">{activity}</p></div>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))}
+      </div>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="/plan/" class="button-primary">自分の旅のリストをつくる</a>
+        <a href="/nearby/" class="button-secondary">周辺スポットを見る</a>
+      </div>
     </div>
   </section>
 </BaseLayout>
