@@ -4,6 +4,7 @@ import PageHero from "../components/PageHero.astro";
 import SectionTitle from "../components/SectionTitle.astro";
 import { faqItems } from "../data/site";
 
+const baseUrl = Astro.site ?? new URL("https://bijinbayashi.com");
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -16,12 +17,35 @@ const faqJsonLd = {
     },
   })),
 };
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "美人林ガイド", item: baseUrl.toString() },
+    { "@type": "ListItem", position: 2, name: "よくある質問", item: new URL("/faq/", baseUrl).toString() },
+  ],
+};
+const faqLinks: Record<string, { text: string; href: string }[]> = {
+  "写真撮影で気をつけることはありますか？": [
+    { text: "十日町市観光協会（撮影・許可の案内）↗", href: "https://www.tokamachishikankou.jp/" },
+  ],
+  "美人林のライブカメラや現在の状況はどこで見られますか？": [
+    { text: "十日町市観光協会（実況・ライブカメラ）↗", href: "https://www.tokamachishikankou.jp/" },
+  ],
+};
+const relatedLinks = [
+  { q: "美人林はどこにありますか？", href: "/", label: "美人林ガイド・トップ" },
+  { q: "駐車場はありますか？", href: "/access/", label: "交通・駐車場" },
+  { q: "見学にはどのくらい時間がかかりますか？", href: "/guide/", label: "美人林を知る（滞在時間）" },
+  { q: "おすすめの季節はいつですか？", href: "/guide/", label: "美人林を知る（見頃）" },
+  { q: "周辺の観光スポットは？", href: "/nearby/", label: "周辺スポット" },
+];
 ---
 
 <BaseLayout
-  title="美人林のよくある質問（FAQ）｜入場無料・所要時間・駐車場・見頃"
+  title="美人林のよくある質問｜駐車場・入場料・散策時間・冬の注意点"
   description="美人林の入場料（無料）、所要時間、駐車場、営業時間、冬のアクセス、見頃の時期、服装、写真撮影についてのよくある質問と回答。"
-  jsonLd={faqJsonLd}
+  jsonLd={[faqJsonLd, breadcrumbJsonLd]}
 >
   <PageHero
     eyebrow="FREQUENTLY ASKED QUESTIONS"
@@ -42,6 +66,17 @@ const faqJsonLd = {
             </summary>
             <div class="mt-5 border-l-2 border-forest-600/30 pl-5 text-sm leading-8 text-slate-600">
               <span class="mr-2 font-serif font-semibold text-forest-800">A.</span>{item.answer}
+              {(faqLinks[item.question] ?? []).length > 0 && (
+                <ul class="mt-4 flex flex-wrap gap-3">
+                  {faqLinks[item.question].map((link) => (
+                    <li>
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-forest-100 px-3 py-1.5 text-xs font-bold text-forest-900 hover:bg-forest-200">
+                        {link.text}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           </details>
         ))}
@@ -53,6 +88,21 @@ const faqJsonLd = {
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="/guide/" class="button-secondary">見頃・料金を見る</a>
         <a href="/access/" class="button-primary">交通・駐車場を見る</a>
+      </div>
+
+      <div class="mt-10 card p-7">
+        <p class="eyebrow">関連ページ</p>
+        <p class="mt-3 text-sm leading-7 text-slate-600">各質問の詳しい答えは、以下のページもご参照ください。</p>
+        <ul class="mt-5 grid gap-3 sm:grid-cols-2">
+          {relatedLinks.map((link) => (
+            <li>
+              <a href={link.href} class="flex items-start gap-2 rounded-xl border border-black/10 p-4 text-sm transition hover:border-forest-700 hover:bg-forest-100/60">
+                <span class="mt-0.5 shrink-0 text-forest-700">Q.</span>
+                <span><span class="text-slate-500">「{link.q}」は</span><br /><span class="font-bold text-forest-900">{link.label}</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   </section>

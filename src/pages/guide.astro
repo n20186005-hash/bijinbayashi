@@ -13,14 +13,35 @@ import {
   aboutMatsunoyama,
   misconceptions,
   conservation,
+  seo,
 } from "../data/site";
 
 const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
+const baseUrl = Astro.site ?? new URL("https://bijinbayashi.com");
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "美人林ガイド", item: baseUrl.toString() },
+    { "@type": "ListItem", position: 2, name: "美人林を知る", item: new URL("/guide/", baseUrl).toString() },
+  ],
+};
+const toc = [
+  { href: "#about", label: "森のなりたち" },
+  { href: "#season", label: "見頃の時期" },
+  { href: "#autumn", label: "紅葉2026" },
+  { href: "#time", label: "滞在時間" },
+  { href: "#fee", label: "入場料" },
+  { href: "#etiquette", label: "マナー" },
+  { href: "#history", label: "歴史" },
+  { href: "#name", label: "名前の由来" },
+];
 ---
 
 <BaseLayout
-  title="美人林の見どころ・季節・料金｜入場無料・所要時間"
-  description="美人林の歴史、ブナ林の特徴、見頃の時期、入場料（無料）、散策時間、服装とマナーをまとめた訪問ガイド。"
+  title="美人林の見どころ・所要時間・紅葉の見頃｜散策ガイド"
+  description="美人林の見どころ、ブナ林の特徴、紅葉・新緑・雪景色の見頃、入場料（無料）、散策の所要時間、服装とマナー、周辺との回り方をまとめた訪問ガイド。"
+  jsonLd={breadcrumbJsonLd}
 >
   <PageHero
     eyebrow="FOREST GUIDE"
@@ -30,7 +51,20 @@ const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
     imageAlt="緑のブナと池の水面"
   />
 
-  <section class="section">
+  <nav class="section-sm" aria-label="このページの目次">
+    <div class="shell">
+      <p class="eyebrow">ON THIS PAGE</p>
+      <ul class="mt-5 flex flex-wrap gap-2">
+        {toc.map((entry) => (
+          <li>
+            <a href={entry.href} class="tag hover:border-forest-700 hover:bg-forest-100">{entry.label}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" id="about">
     <div class="shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-20">
       <article class="prose-jp">
         <p class="eyebrow">STORY</p>
@@ -85,6 +119,20 @@ const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
           写真を落ち着いて撮るなら、観光客が増える前の朝が向いています。ただし冬の早朝は路面凍結が強く、除雪前の場合があります。安全を優先し、明るくなってから入りましょう。
         </p>
 
+        <h2 id="autumn">紅葉の見頃（2026）</h2>
+        <div class="mt-6 rounded-2xl border border-forest-700/25 bg-forest-100/60 p-6 sm:p-7">
+          <p class="text-xs font-bold tracking-[.16em] text-forest-700">AUTUMN 2026</p>
+          <p class="mt-3 text-sm leading-8 text-slate-700">
+            美人林の黄葉（紅葉）の見頃は、十日町市観光協会などの案内でも例年<strong>11月上旬〜中旬</strong>とされています。2026年も同時期が目安となりますが、当年の気温や標高によって前後するため、出発前に最新の色づき情報をご確認ください。
+          </p>
+          <p class="mt-3 text-sm leading-8 text-slate-600">
+            森全体が柔らかな金色に染まる様子は、一年の中でも特に撮影におすすめの時期です。朝夕の冷え込みが強まるため、防寒着のご用意を。晴れの日の光は幹と落葉のコントラストを一層引き立てます。
+          </p>
+          <p class="mt-4 text-xs leading-6 text-slate-500">情報は 2026年10月時点の目安。最新の見頃・色づきは
+            <a href={seo.govtTourismUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-forest-700/30 underline-offset-2 hover:text-forest-900">新潟県観光協会（外部リンク）</a>
+            など公式案内でご確認ください。</p>
+        </div>
+
         <h2 id="time">おすすめの滞在時間</h2>
         <ul>
           <li><strong>20〜40分：</strong>森を一周し、代表的な景色を見る。</li>
@@ -102,6 +150,9 @@ const item = planItems.find((entry) => entry.id === "bijinbayashi")!;
           <PlanButton item={item} compact />
         </div>
         <p class="notice mt-6">隣接する森の学校「キョロロ」や周辺の美術施設・温泉には別途料金が必要です。最新の開館日・料金は各施設で確認してください。</p>
+        <p class="mt-4 text-xs leading-6 text-slate-500">所在地・開放状況・季節などの基本情報は
+          <a href="https://www.tokamachishikankou.jp/" target="_blank" rel="noopener noreferrer" class="underline decoration-forest-700/30 underline-offset-2 hover:text-forest-900">十日町市観光協会（外部リンク）</a>
+          などの公的・公式案内もご参照ください（2026年10月時点の目安）。</p>
 
         <h2 id="etiquette">森を守るためのマナー</h2>
         <ul>

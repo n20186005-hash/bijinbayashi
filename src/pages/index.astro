@@ -94,6 +94,24 @@ const attractionJsonLd = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
+    {
+      "@type": "Organization",
+      "@id": `${baseUrl}#organization`,
+      name: "美人林ガイド",
+      url: baseUrl.toString(),
+      description: "美人林（新潟県十日町市松之山）を案内する、非公式の観光ガイドです。自治体・観光協会等が運営する公式サイトではありません。",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "美人林ガイド",
+          item: baseUrl.toString(),
+        },
+      ],
+    },
   ],
 };
 
@@ -102,8 +120,8 @@ const stars = "★".repeat(starFull) + "☆".repeat(5 - starFull);
 ---
 
 <BaseLayout
-  title="美人林（新潟・十日町）ガイド｜ブナ林・入場無料・アクセス・駐車場"
-  description="新潟県十日町市松之山の美人林（ブナ林）の観光ガイド。入場無料、所要時間（約20〜40分）、駐車場、車・電車・バスでのアクセス、四季の見どころ（新緑・紅葉・雪景色）、周辺の松之山温泉・清津峡情報をまとめています。"
+  title="美人林｜新潟県十日町市のブナ林・見どころと観光ガイド"
+  description="新潟県十日町市松之山の美人林を紹介。約100年のブナ林の見どころ、紅葉・新緑・雪景色の時期、駐車場、アクセス、散策の所要時間をわかりやすく案内する非公式観光ガイドです。"
   jsonLd={attractionJsonLd}
 >
   <section class="relative isolate min-h-[760px] overflow-hidden bg-forest-950 text-white sm:min-h-[820px]">
@@ -238,6 +256,31 @@ const stars = "★".repeat(starFull) + "☆".repeat(5 - starFull);
           </tbody>
         </table>
       </div>
+
+      <h2 class="display mt-16 text-2xl sm:text-3xl">美人林の見頃まとめ（月別目安）</h2>
+      <p class="mt-4 max-w-3xl text-sm leading-7 text-white/60">一年を通じて楽しめますが、撮影や散策の目的に合わせた目安です。積雪期は道路・天候の確認を優先してください。</p>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-white/[.055] p-6">
+          <p class="text-xs font-bold tracking-[.14em] text-white/45">新緑</p>
+          <p class="mt-3 font-serif text-2xl">5月上旬</p>
+          <p class="mt-2 text-sm text-white/65">残雪と若葉の対比。水たまりの反射も狙えます。</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[.055] p-6">
+          <p class="text-xs font-bold tracking-[.14em] text-white/45">深緑</p>
+          <p class="mt-3 font-serif text-2xl">6〜9月</p>
+          <p class="mt-2 text-sm text-white/65">濃い緑と木陰。雨上がりは幹の色が深まります。</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[.055] p-6">
+          <p class="text-xs font-bold tracking-[.14em] text-white/45">黄葉（紅葉）</p>
+          <p class="mt-3 font-serif text-2xl">11月上旬〜中旬</p>
+          <p class="mt-2 text-sm text-white/65">森全体が金色に。2026年も同時期が目安です。</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[.055] p-6">
+          <p class="text-xs font-bold tracking-[.14em] text-white/45">雪景色</p>
+          <p class="mt-3 font-serif text-2xl">12〜4月</p>
+          <p class="mt-2 text-sm text-white/65">白い幹と静寂。冬用装備と道路確認を。</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -271,12 +314,12 @@ const stars = "★".repeat(starFull) + "☆".repeat(5 - starFull);
             <span aria-hidden="true">↗</span>
           </a>
           <p class="mt-5 text-xs leading-6 text-white/45">
-            評価・口コミは Google マップのユーザー評価を同期しています（同期時期：2026年9月）。著作権は各投稿者および Google マップに帰属します。
+            評価・口コミは Google マップのユーザー評価を同期しています（同期時期：2026年10月）。著作権は各投稿者および Google マップに帰属します。
           </p>
         </div>
       </div>
       <p class="mt-4 text-xs leading-6 text-white/45">
-        評価と口コミ数は Google マップ（Google Maps）のユーザー評価に基づき同期しています · 2026年9月 · <a href={site.rating.url} target="_blank" rel="noopener noreferrer" class="underline decoration-white/30 underline-offset-2 hover:text-white">Google マップですべての評価を見る↗</a>
+        評価と口コミ数は Google マップ（Google Maps）のユーザー評価に基づき同期しています · 2026年10月 · <a href={site.rating.url} target="_blank" rel="noopener noreferrer" class="underline decoration-white/30 underline-offset-2 hover:text-white">Google マップですべての評価を見る↗</a>
       </p>
     </div>
   </section>

@@ -21,7 +21,14 @@ const {
   noindex = false,
 } = Astro.props;
 
-const pageTitle = title === site.name ? `${site.name}｜松之山のブナ林 非公式ガイド` : `${title}｜${site.name}`;
+// タイトルの末尾にサイト名を付与。ただし渡された title がすでにサイト名（美人林）で
+// 始まる場合はそのまま使う（例：「美人林｜新潟県…」）。そうしないと「…｜美人林｜美人林」となる。
+const pageTitle =
+  title === site.name
+    ? `${site.name}｜松之山のブナ林 非公式ガイド`
+    : title.startsWith(site.name)
+      ? title
+      : `${title}｜${site.name}`;
 const base = Astro.site ?? Astro.url.origin;
 const canonical = new URL(Astro.url.pathname, base).toString();
 const ogImage = new URL(image, base).toString();
