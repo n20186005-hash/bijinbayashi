@@ -26,6 +26,7 @@ const {
       <p class="text-xs font-bold tracking-[.2em] text-white/65">{eyebrow}</p>
       <h1 class="display mt-5 text-4xl sm:text-5xl lg:text-6xl">{title}</h1>
       <p class="mt-6 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">{description}</p>
+      <slot />
     </div>
     <span class="sr-only">{imageAlt}</span>
   </div>

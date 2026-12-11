@@ -1,5 +1,7 @@
 import type { APIRoute } from "astro";
 
+import { nearbyPlaces, nearbyPath } from "../data/nearby";
+
 const pages = [
   "/",
   "/guide/",
@@ -11,6 +13,7 @@ const pages = [
   "/faq/",
   "/credits/",
   "/privacy/",
+  ...nearbyPlaces.map((place) => nearbyPath(place.slug)),
 ];
 
 export const GET: APIRoute = ({ site }) => {

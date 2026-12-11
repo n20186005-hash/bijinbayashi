@@ -5,6 +5,9 @@ import SectionTitle from "../components/SectionTitle.astro";
 import PlanButton from "../components/PlanButton.astro";
 import { planItems, audienceRoutes } from "../data/site";
 
+import { nearbyPlaces, nearbyPath } from "../data/nearby";
+
+const areas = [...new Set(nearbyPlaces.map((place) => place.area))];
 const nearbyIds = ["kyororo", "matsunoyama-onsen", "hoshitoge", "nobutai", "kiyotsukyo"];
 const nearby = planItems.filter((item) => nearbyIds.includes(item.id));
 const meta = {
@@ -18,7 +21,7 @@ const meta = {
 
 <BaseLayout
   title="美人林周辺スポット｜清津峡・松之山温泉・星峠の棚田"
-  description="美人林と一緒に巡りたいキョロロ、松之山温泉、星峠の棚田、農舞台、清津峡を紹介。"
+  description="美人林から巡る松之山・松代・十日町の観光案内。キョロロ、松之山温泉、星峠の棚田、農舞台、清津峡などの写真・交通・地図を掲載。"
 >
   <PageHero
     eyebrow="AROUND BIJIN BAYASHI"
@@ -43,24 +46,46 @@ const meta = {
                 <div class:list={["relative min-h-64 overflow-hidden", index === 0 ? "lg:min-h-[420px]" : ""]}>
                   <img
                     src={index === 0 ? "/images/bijinbayashi-pond.webp" : index === 1 ? "/images/bijinbayashi-winter.webp" : index === 2 ? "/images/bijinbayashi-landscape.webp" : "/images/bijinbayashi-spring.webp"}
-                    alt="松之山・十日町の里山風景"
+                    alt="美人林の風景"
                     class="absolute inset-0 h-full w-full object-cover"
                     width="1400" height="1050" loading="lazy"
                   />
                   <div class="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent"></div>
+                  <span class="absolute top-5 right-5 rounded-full bg-black/65 px-3 py-1 text-xs text-white">写真：美人林</span>
                   <span class="absolute bottom-5 left-5 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-forest-900">{details.label}</span>
                 </div>
                 <div class="p-7 sm:p-9">
                   <p class="text-xs font-bold tracking-[.16em] text-forest-700">STAY {details.duration}</p>
                   <h2 class="mt-3 font-serif text-2xl sm:text-3xl">{details.title}</h2>
                   <p class="mt-5 text-sm leading-8 text-slate-600">{details.text}</p>
-                  <div class="mt-7"><PlanButton item={item} compact /></div>
+                  <div class="mt-7 flex flex-wrap gap-3"><PlanButton item={item} compact /><a class="button-secondary" href={nearbyPath(item.id)}>{details.title}の詳細</a></div>
                 </div>
               </div>
             </article>
           );
         })}
       </div>
+    </div>
+  </section>
+
+  <section class="section bg-forest-100">
+    <div class="shell">
+      <SectionTitle eyebrow="AREA GUIDE" title="地域別の周辺スポット" description="松之山の温泉とアート、松代の棚田、川西・十日町・中里の立ち寄り先を選べます。" />
+      {areas.map((area) => (
+        <div class="mt-9">
+          <h2 class="font-serif text-2xl">{area}</h2>
+          <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {nearbyPlaces.filter((place) => place.area === area).map((place) => (
+              <li class="card">
+                <a class="block p-5" href={nearbyPath(place.slug)}>
+                  <h3 class="font-serif text-xl">{place.name}</h3>
+                  <p class="mt-2 text-sm leading-6 text-slate-600">{place.summary}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   </section>
 
