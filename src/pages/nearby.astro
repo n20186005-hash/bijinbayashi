@@ -24,7 +24,7 @@ const meta = {
   description="美人林から巡る松之山・松代・十日町の観光案内。キョロロ、松之山温泉、星峠の棚田、農舞台、清津峡などの写真・交通・地図を掲載。"
 >
   <PageHero
-    eyebrow="AROUND BIJIN BAYASHI"
+    eyebrow="美人林の周辺"
     title="周辺スポット"
     description="森だけで帰らず、温泉、棚田、自然科学、現代美術へ。松之山・まつだいの一日をつなぎます。"
     image="/images/bijinbayashi-landscape.webp"
@@ -33,7 +33,7 @@ const meta = {
   <section class="section">
     <div class="shell">
       <SectionTitle
-        eyebrow="NEARBY PLACES"
+        eyebrow="立ち寄り先"
         title="美人林から、もう一歩先へ"
         description="移動時間は天候と道路状況で変わります。特に冬は立ち寄り先を絞り、日没と積雪を考慮してください。"
       />
@@ -55,7 +55,7 @@ const meta = {
                   <span class="absolute bottom-5 left-5 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-forest-900">{details.label}</span>
                 </div>
                 <div class="p-7 sm:p-9">
-                  <p class="text-xs font-bold tracking-[.16em] text-forest-700">STAY {details.duration}</p>
+                  <p class="text-xs font-bold tracking-[.16em] text-forest-700">滞在目安 {details.duration}</p>
                   <h2 class="mt-3 font-serif text-2xl sm:text-3xl">{details.title}</h2>
                   <p class="mt-5 text-sm leading-8 text-slate-600">{details.text}</p>
                   <div class="mt-7 flex flex-wrap gap-3"><PlanButton item={item} compact /><a class="button-secondary" href={nearbyPath(item.id)}>{details.title}の詳細</a></div>
@@ -70,7 +70,7 @@ const meta = {
 
   <section class="section bg-forest-100">
     <div class="shell">
-      <SectionTitle eyebrow="AREA GUIDE" title="地域別の周辺スポット" description="松之山の温泉とアート、松代の棚田、川西・十日町・中里の立ち寄り先を選べます。" />
+      <SectionTitle eyebrow="地域で選ぶ" title="地域別の周辺スポット" description="松之山の温泉とアート、松代の棚田、川西・十日町・中里の立ち寄り先を選べます。" />
       {areas.map((area) => (
         <div class="mt-9">
           <h2 class="font-serif text-2xl">{area}</h2>
@@ -92,22 +92,22 @@ const meta = {
   <section class="section bg-forest-950 text-white">
     <div class="shell">
       <header class="max-w-3xl">
-        <p class="text-xs font-bold tracking-[.18em] text-white/45">ROUTE IDEAS</p>
+        <p class="text-xs font-bold tracking-[.18em] text-white/45">旅程を組む</p>
         <h2 class="display mt-4 text-3xl sm:text-4xl lg:text-5xl">過ごし方から選ぶモデルコース</h2>
       </header>
       <div class="mt-12 grid gap-5 lg:grid-cols-3">
         <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
-          <p class="text-xs tracking-[.16em] text-white/45">3 HOURS</p>
+          <p class="text-xs tracking-[.16em] text-white/45">約3時間</p>
           <h3 class="mt-4 font-serif text-2xl">森と自然科学</h3>
           <p class="mt-5 text-sm leading-8 text-white/65">美人林 40分 → キョロロ 90分 → 周辺で昼食。移動が少なく、雨の日や子ども連れにも組みやすいコース。</p>
         </article>
         <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
-          <p class="text-xs tracking-[.16em] text-white/45">1 DAY</p>
+          <p class="text-xs tracking-[.16em] text-white/45">1日</p>
           <h3 class="mt-4 font-serif text-2xl">森・棚田・温泉</h3>
           <p class="mt-5 text-sm leading-8 text-white/65">美人林 → 松之山で昼食 → 星峠の棚田 → 松之山温泉。車で里山景観をつなぐ定番の一日。</p>
         </article>
         <article class="rounded-3xl border border-white/10 bg-white/[.055] p-7">
-          <p class="text-xs tracking-[.16em] text-white/45">ART DAY</p>
+          <p class="text-xs tracking-[.16em] text-white/45">アートを巡る1日</p>
           <h3 class="mt-4 font-serif text-2xl">森と大地の芸術</h3>
           <p class="mt-5 text-sm leading-8 text-white/65">美人林 → 農舞台・里山食堂 → 清津峡。施設の予約・休館日を先に確認し、移動時間に余裕を。</p>
         </article>
@@ -127,7 +127,7 @@ const meta = {
   <section class="section">
     <div class="shell">
       <SectionTitle
-        eyebrow="BY TRAVEL STYLE"
+        eyebrow="同行者に合わせる"
         title="旅のスタイルから選ぶ"
         description="同行者の構成やペースに合わせて、無理のない組み方を選べます。"
       />

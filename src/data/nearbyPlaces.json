@@ -20,7 +20,11 @@
     "coordinates": "37.0997018,138.6173461",
     "operator": "十日町市（市立里山科学館）",
     "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/shogaigakushuka/1/gyomu/1450417419089.html",
-    "highlight": "展示は雪里の生物多様性がテーマです。館内で見た昆虫や野鳥を覚えておくと、隣接する美人林や周囲のため池での観察につながります。"
+    "highlight": "展示は雪里の生物多様性がテーマです。館内で見た昆虫や野鳥を覚えておくと、隣接する美人林や周囲のため池での観察につながります。",
+    "visitFaq": {
+      "question": "美人林とどちらを先に回ると楽しめますか？",
+      "answer": "雨が降りそうな日はキョロロの展示を先に。晴れている日は森を歩き、見かけた虫や植物を館内の展示と見比べる楽しみ方もあります。"
+    }
   },
   {
     "slug": "matsunoyama-onsen",
@@ -41,7 +45,11 @@
     "parking": "大型車：有り",
     "contact": "松代・松之山温泉観光案内所",
     "coordinates": "37.06469768402,138.5990524292",
-    "highlight": "温泉街は山あいの坂に沿って続きます。塩分の強い湯と共同浴場を軸に、里山ビジターセンターで地域の湯治文化に触れてから旅館街を散策できます。"
+    "highlight": "温泉街は山あいの坂に沿って続きます。塩分の強い湯と共同浴場を軸に、里山ビジターセンターで地域の湯治文化に触れてから旅館街を散策できます。",
+    "visitFaq": {
+      "question": "温泉街歩きと入浴はどちらを先にしますか？",
+      "answer": "坂道の散策を先に済ませると、湯上がりに長く歩く必要がありません。日帰りなら鷹の湯、泊まるなら宿の入浴時間に合わせます。"
+    }
   },
   {
     "slug": "snow-park",
@@ -64,7 +72,11 @@
     "coordinates": "37.0521897,138.5975518",
     "operator": "有限会社湯米心まつのやま",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "雪遊びの企画とリフトを使う滑走では受付や装備が異なります。温泉街に滞在するなら、ゲレンデと入浴の間に着替えや休憩の時間を確保できます。"
+    "highlight": "雪遊びの企画とリフトを使う滑走では受付や装備が異なります。温泉街に滞在するなら、ゲレンデと入浴の間に着替えや休憩の時間を確保できます。",
+    "visitFaq": {
+      "question": "滑らない家族と一緒に行くときは何を確認しますか？",
+      "answer": "受付で滑走者と雪遊びの利用範囲、待ち合わせ場所を確かめます。営業案内で当日のリフトと遊べる区画を見てから向かいます。"
+    }
   },
   {
     "slug": "daigonji",
@@ -87,7 +99,11 @@
     "coordinates": "37.0413889,138.5638889",
     "operator": "有限会社湯米心まつのやま",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "高原ではテントサイトと池の周りで過ごす時間を分けられます。森のそばで日没を迎えるキャンプと、明るいうちの短い散策では必要な準備が変わります。"
+    "highlight": "高原ではテントサイトと池の周りで過ごす時間を分けられます。森のそばで日没を迎えるキャンプと、明るいうちの短い散策では必要な準備が変わります。",
+    "visitFaq": {
+      "question": "食料や飲み物はどこで用意したらいいですか？",
+      "answer": "高原へ入る前に松之山などで揃えます。宿泊利用は管理棟で予約した区画と受付時刻を確かめてから設営へ進みます。"
+    }
   },
   {
     "slug": "ryounkaku",
@@ -111,7 +127,11 @@
     "highlight": "国の登録有形文化財となっている木造の宿です。温泉そのものに加え、雪国の旅館に残る木の建具や廊下も見どころです。",
     "operator": "株式会社凌雲閣松之山ホテル",
     "operatorSource": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6110001021342",
-    "visitSource": "https://www.ryounkaku.net/"
+    "visitSource": "https://www.ryounkaku.net/",
+    "visitFaq": {
+      "question": "建物だけ見たい場合はどう訪ねますか？",
+      "answer": "宿に入る前に外観を眺め、館内を見たい場合は宿泊や日帰り入浴の利用条件を旅館に問い合わせます。"
+    }
   },
   {
     "slug": "naste-view",
@@ -135,7 +155,11 @@
     "highlight": "湯山にある日帰り浴場で、温泉街の坂道を歩く日とは別に里山を眺めながら入浴できます。夕方の区分で料金が変わるため、到着時刻に合わせて選べます。",
     "visitSource": "https://yunoyama.jp/information/",
     "operator": "株式会社ナステビック",
-    "operatorSource": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7110001021184"
+    "operatorSource": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7110001021184",
+    "visitFaq": {
+      "question": "松之山温泉街へ歩いて行くときと同じ目的地ですか？",
+      "answer": "湯山にある別の施設です。「ナステビュウ湯の山」を地図に指定し、建物と駐車場の入口を確認します。"
+    }
   },
   {
     "slug": "takanoyu",
@@ -158,7 +182,11 @@
     "coordinates": "37.0650119,138.6006393",
     "operator": "有限会社湯米心まつのやま",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "鷹の湯は宿に泊まらず温泉街の湯に入れる施設です。散策の途中に寄りやすく、共同浴場らしく受付と浴場がまとまっています。"
+    "highlight": "鷹の湯は宿に泊まらず温泉街の湯に入れる施設です。散策の途中に寄りやすく、共同浴場らしく受付と浴場がまとまっています。",
+    "visitFaq": {
+      "question": "宿泊しない日でも温泉街と組み合わせられますか？",
+      "answer": "入浴は温泉街を歩いたあとに組むと移動が楽です。営業終了だけでなく、受付の終了にも間に合うようにします。"
+    }
   },
   {
     "slug": "australia-house",
@@ -181,7 +209,11 @@
     "coordinates": "37.058028268181,138.55612099171",
     "highlight": "オーストラリアと越後妻有の作家交流を支える建物です。集落の家並みと、現代建築の鋭い屋根の線を見比べると立地の面白さが分かります。",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
+    "visitFaq": {
+      "question": "外観と室内を同じ日に見られますか？",
+      "answer": "室内を見たい日は大地の芸術祭の公開日を選びます。外観は集落の通行を妨げない位置から眺め、敷地の案内に従います。"
+    }
   },
   {
     "slug": "dream-house",
@@ -202,7 +234,11 @@
     "parking": "有り",
     "contact": "「大地の芸術祭の里」総合案内所",
     "coordinates": "37.0651079,138.5940093",
-    "highlight": "マリーナ・アブラモヴィッチが夢を題材にした作品です。古民家を作品の器として使い、宿泊の時間そのものが鑑賞の一部になります。"
+    "highlight": "マリーナ・アブラモヴィッチが夢を題材にした作品です。古民家を作品の器として使い、宿泊の時間そのものが鑑賞の一部になります。",
+    "visitFaq": {
+      "question": "鑑賞と宿泊の予約は同じですか？",
+      "answer": "宿泊は宿泊用の予約枠を使います。日中の鑑賞だけなら公開日を選び、夜を過ごす予定と分けて計画します。"
+    }
   },
   {
     "slug": "last-class",
@@ -225,7 +261,11 @@
     "coordinates": "37.0680654,138.632761",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "クリスチャン・ボルタンスキーとジャン・カルマンが旧校舎を使った作品です。明るい展示室とは異なり、目が暗さに慣れるにつれて物の輪郭や光源の位置が見えてきます。"
+    "highlight": "クリスチャン・ボルタンスキーとジャン・カルマンが旧校舎を使った作品です。明るい展示室とは異なり、目が暗さに慣れるにつれて物の輪郭や光源の位置が見えてきます。",
+    "visitFaq": {
+      "question": "暗い教室では何に注意しますか？",
+      "answer": "足元が見えるまで少し待ち、階段と敷居は一歩ずつ進みます。同行者とは入口付近で集合場所を決めておくと安心です。"
+    }
   },
   {
     "slug": "hoshitoge",
@@ -248,7 +288,11 @@
     "coordinates": "37.124242654364,138.52952420712",
     "highlight": "丘陵の斜面に大小およそ200枚の田が広がります。冬の積雪、春の水面、稲が伸びる夏では、同じ展望地点から見える田の線が変わります。",
     "operator": "星峠集落協定・星峠の棚田を守る会",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html",
+    "visitFaq": {
+      "question": "水鏡を撮るには田んぼの中に入りますか？",
+      "answer": "展望場所から撮れます。植え付け前など水が張られる時期を選び、田と畦には入らず望遠で画角を調整します。"
+    }
   },
   {
     "slug": "gimyo",
@@ -271,7 +315,11 @@
     "coordinates": "37.1345106,138.567495",
     "highlight": "国道側から見下ろすと、田と桜を同じ視界に収められます。桜の季節以外は、木の影と畦の斜めの線にも目を向けてみてください。",
     "operator": "蒲生集落・株式会社トロノキファーム",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html",
+    "visitFaq": {
+      "question": "儀明と蒲生を一度に回れますか？",
+      "answer": "別々の地点です。それぞれを地図に保存し、儀明は桜と田、蒲生は斜面の田の重なりに注目します。"
+    }
   },
   {
     "slug": "kamo",
@@ -294,7 +342,11 @@
     "coordinates": "37.1357851,138.5796507",
     "highlight": "蒲生では谷を見下ろす向きに田が並びます。道路から脇へ入って展望場所に着くため、国道沿いから見下ろす儀明とは観賞の動線が異なります。",
     "operator": "蒲生の棚田を守る会・蒲生集落協定",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html",
+    "visitFaq": {
+      "question": "儀明と同じ場所に車を停められますか？",
+      "answer": "別の目的地として移動します。現地の駐車案内に従い、農道や農作業車の出入り口を空けて鑑賞します。"
+    }
   },
   {
     "slug": "nobutai",
@@ -317,7 +369,11 @@
     "coordinates": "37.1315924,138.6149701",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "建物の中だけでなく、棚田や斜面も作品の舞台です。館内作品を一巡してから外へ出ると、集落の地形を取り込んだ展示のつくりが分かります。"
+    "highlight": "建物の中だけでなく、棚田や斜面も作品の舞台です。館内作品を一巡してから外へ出ると、集落の地形を取り込んだ展示のつくりが分かります。",
+    "visitFaq": {
+      "question": "電車の待ち時間でどこまで回れますか？",
+      "answer": "まつだい駅側の館内を優先します。屋外へ行くなら帰りの列車を先に見て、駅へ戻る分の時間を残します。"
+    }
   },
   {
     "slug": "matsudai-museum",
@@ -340,7 +396,11 @@
     "coordinates": "37.1317199,138.6140795",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "雪国の暮らしを伝える古民家の資料館です。農具を見ると、松代の棚田を景色としてだけでなく、人が耕す場所として捉え直せます。"
+    "highlight": "雪国の暮らしを伝える古民家の資料館です。農具を見ると、松代の棚田を景色としてだけでなく、人が耕す場所として捉え直せます。",
+    "visitFaq": {
+      "question": "農舞台と資料館の違いは何ですか？",
+      "answer": "資料館は松代の暮らしと地域史、農舞台は現代美術が中心です。続けて見る場合は、受付で共通券の対象作品を確認します。"
+    }
   },
   {
     "slug": "matsudai-castle-park",
@@ -361,7 +421,11 @@
     "parking": "普通車：有り",
     "contact": "松代・松之山温泉観光案内所",
     "coordinates": "37.126541645852,138.61251852884",
-    "highlight": "松代駅の南側から城山へ上がる散策です。麓で棚田と里山を近くに見たあと、山頂側から集落と谷の位置関係を見渡せます。"
+    "highlight": "松代駅の南側から城山へ上がる散策です。麓で棚田と里山を近くに見たあと、山頂側から集落と谷の位置関係を見渡せます。",
+    "visitFaq": {
+      "question": "山頂の建物が閉まっている日は何を見られますか？",
+      "answer": "公園の通行案内に従い、歩ける範囲で山道や山頂側の建物の外観を見ます。館内展示が目当てなら公開日を選びます。"
+    }
   },
   {
     "slug": "matsudai-ski",
@@ -384,7 +448,11 @@
     "coordinates": "37.1266249,138.6055766",
     "operator": "松代総合開発・上越観光開発共同事業体",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "まつだい駅に近い冬のゲレンデです。半日券やナイターもあり、里山で一日を過ごす旅に短い滑走時間を組み込めます。"
+    "highlight": "まつだい駅に近い冬のゲレンデです。半日券やナイターもあり、里山で一日を過ごす旅に短い滑走時間を組み込めます。",
+    "visitFaq": {
+      "question": "リフトが動く前に現地へ行けば滑れますか？",
+      "answer": "積雪状況や当日のリフト運行、開放コースをスキー場の案内で確認してから向かいます。"
+    }
   },
   {
     "slug": "nunagawa",
@@ -407,7 +475,11 @@
     "coordinates": "37.1163365,138.5676473",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "旧小学校の教室や校庭を活用した拠点です。展示を見るときは作品だけでなく、窓の向こうの里山や学校時代の建物の使い方にも目を向けてください。"
+    "highlight": "旧小学校の教室や校庭を活用した拠点です。展示を見るときは作品だけでなく、窓の向こうの里山や学校時代の建物の使い方にも目を向けてください。",
+    "visitFaq": {
+      "question": "学校の中は自由に見て回れますか？",
+      "answer": "開催日の受付で公開教室を確認し、順路に沿って見学します。開いている展示を選ぶと校舎の雰囲気も味わえます。"
+    }
   },
   {
     "slug": "shedding-house",
@@ -428,7 +500,11 @@
     "parking": "普通車／公民館（きゃっしー会館）に駐車",
     "contact": "「大地の芸術祭の里」総合案内所",
     "coordinates": "37.1228374,138.5337259",
-    "highlight": "古民家の壁や柱を彫刻のように彫り込んだ作品です。光の方向で彫り跡の陰影が変わり、家の構造と表面の加工がいっしょに見えてきます。"
+    "highlight": "古民家の壁や柱を彫刻のように彫り込んだ作品です。光の方向で彫り跡の陰影が変わり、家の構造と表面の加工がいっしょに見えてきます。",
+    "visitFaq": {
+      "question": "どこに彫刻の跡が見えますか？",
+      "answer": "一面だけでなく、床や壁から梁へと目を移すと家全体に彫り跡が続いています。鑑賞と宿泊はそれぞれの利用案内から計画します。"
+    }
   },
   {
     "slug": "shibatoge-onsen",
@@ -451,7 +527,11 @@
     "coordinates": "37.150650309632,138.61731380849",
     "operator": "松代総合開発・上越観光開発共同事業体",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "高台から眼下の谷を眺める温泉です。朝の気象に左右される雲海と、日中でも楽しめる山並みを別々の見どころとして計画できます。"
+    "highlight": "高台から眼下の谷を眺める温泉です。朝の気象に左右される雲海と、日中でも楽しめる山並みを別々の見どころとして計画できます。",
+    "visitFaq": {
+      "question": "日帰りでも朝の雲海を見られますか？",
+      "answer": "雲海を見たい時間帯と日帰り入浴の受付は分けて確認します。入浴前に景色を楽しむ場合も、現地で利用できる場所に従います。"
+    }
   },
   {
     "slug": "matsudai-roadside",
@@ -474,7 +554,11 @@
     "coordinates": "37.1325637,138.6138618",
     "operator": "松代総合開発・上越観光開発共同事業体",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "鉄道駅と国道沿いの休憩拠点が一か所にあります。棚田方面への車の手配と、駅南側の農舞台へ徒歩で行く予定をここで組み合わせられます。"
+    "highlight": "鉄道駅と国道沿いの休憩拠点が一か所にあります。棚田方面への車の手配と、駅南側の農舞台へ徒歩で行く予定をここで組み合わせられます。",
+    "visitFaq": {
+      "question": "まつだい駅に着いてからどこで待ち合わせますか？",
+      "answer": "鉄道と車を乗り継ぐなら駅と道の駅をセットで地図に保存します。買い物を予定する場合は売店の営業時間も見ておきます。"
+    }
   },
   {
     "slug": "inubushi-castle",
@@ -495,7 +579,11 @@
     "parking": "",
     "contact": "松代・松之山温泉観光案内所",
     "coordinates": "37.1408999,138.6463811",
-    "highlight": "山城の名残を見る場所です。建物よりも尾根や斜面の起伏に注目すると、集落の上に城を置いた理由が読み取りやすくなります。"
+    "highlight": "山城の名残を見る場所です。建物よりも尾根や斜面の起伏に注目すると、集落の上に城を置いた理由が読み取りやすくなります。",
+    "visitFaq": {
+      "question": "雨上がりに見学するときはどこまで進みますか？",
+      "answer": "入口で足元を見て、ぬかるみや滑る斜面に入らず引き返せる範囲にします。山頂を目的にするなら乾いた日を選びます。"
+    }
   },
   {
     "slug": "murono-castle",
@@ -516,7 +604,11 @@
     "parking": "",
     "contact": "松代・松之山温泉観光案内所",
     "coordinates": "37.1053904,138.546813",
-    "highlight": "室野では、地形と城跡の案内が見学の手がかりになります。城山に建つ松代城の展示施設とは入口が異なります。"
+    "highlight": "室野では、地形と城跡の案内が見学の手がかりになります。城山に建つ松代城の展示施設とは入口が異なります。",
+    "visitFaq": {
+      "question": "犬伏城跡と同じ入口ですか？",
+      "answer": "別の城跡なので室野城跡を個別に指定します。二つを回る場合は、それぞれの入口と戻り時間を分けて計画します。"
+    }
   },
   {
     "slug": "kiyotsukyo",
@@ -539,7 +631,11 @@
     "coordinates": "36.9728204,138.749898",
     "operator": "株式会社なかさと",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "片道約750メートルのトンネルから柱状節理の岩壁を眺めます。奥の水鏡は浅い壁際から進めますが、奥まで行くと靴が濡れることがあります。"
+    "highlight": "片道約750メートルのトンネルから柱状節理の岩壁を眺めます。奥の水鏡は浅い壁際から進めますが、奥まで行くと靴が濡れることがあります。",
+    "visitFaq": {
+      "question": "現地で当日券を買う前提で大丈夫ですか？",
+      "answer": "繁忙期には事前予約制の日があります。訪問日の扱いを公式案内で確かめ、必要な日は出発前にチケットを取ります。"
+    }
   },
   {
     "slug": "house-of-light",
@@ -562,7 +658,11 @@
     "coordinates": "37.1891644,138.7297739",
     "operator": "株式会社まちづくり川西",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "ジェームズ・タレルの作品を宿泊と見学の両方で体験できる建物です。開口部で切り取られた空は、周囲を見渡す展望台とは異なる見え方をします。"
+    "highlight": "ジェームズ・タレルの作品を宿泊と見学の両方で体験できる建物です。開口部で切り取られた空は、周囲を見渡す展望台とは異なる見え方をします。",
+    "visitFaq": {
+      "question": "日帰りの鑑賞と宿泊で見られるものは違いますか？",
+      "answer": "日帰りは公開時間内の建物と作品を見学します。日没後や翌朝の光も体験したい場合は別に宿泊枠を予約します。"
+    }
   },
   {
     "slug": "senda-roadside",
@@ -585,7 +685,11 @@
     "coordinates": "37.1989479,138.6864471",
     "highlight": "仙田を通る国道252号の休憩地点です。川沿いの集落を走る途中に寄り、売店で地元の品を見たり休憩したりしてから移動を続けられます。",
     "operator": "株式会社あいポート仙田（仙田体験交流館）",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
+    "visitFaq": {
+      "question": "売店の営業時間外でも休憩計画に入れられますか？",
+      "answer": "道の駅の駐車やトイレと売店は利用時間を分けて考えます。食事や買い物が必要なら売店の開店中に立ち寄ります。"
+    }
   },
   {
     "slug": "akatani-keyaki",
@@ -608,7 +712,11 @@
     "coordinates": "37.205281360324,138.68865411775",
     "highlight": "太い幹のすぐ近くより、境内の少し離れた位置から見ると枝の広がりがよく分かります。社を一緒に視界に入れると木の大きさをつかめます。",
     "operator": "赤谷十二社",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/section/yoran/statistics/statistics_10.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/section/yoran/statistics/statistics_10.html",
+    "visitFaq": {
+      "question": "ケヤキを近くから撮るときの注意点は？",
+      "answer": "根元へ踏み込まず、参道を空けて通路側から撮ります。少し下がると太い幹と神社の木立を一緒に収められます。"
+    }
   },
   {
     "slug": "niroku-park",
@@ -629,7 +737,11 @@
     "parking": "",
     "contact": "十日町市観光協会",
     "coordinates": "37.165982092651,138.72830959907",
-    "highlight": "美人林と同じブナでも、林縁の明るさや幹の並びが異なります。二つの林を巡る日は、林の中と入口の両方で景色を比べてみてください。"
+    "highlight": "美人林と同じブナでも、林縁の明るさや幹の並びが異なります。二つの林を巡る日は、林の中と入口の両方で景色を比べてみてください。",
+    "visitFaq": {
+      "question": "雨上がりにはどう歩けばいいですか？",
+      "answer": "濡れた落ち葉で滑りやすいため、足元の固い区間を往復します。写真を撮るときも林床に踏み込まず、道の上から幹の並びを見ます。"
+    }
   },
   {
     "slug": "noguchi-park",
@@ -650,7 +762,11 @@
     "parking": "20台",
     "contact": "",
     "coordinates": "37.2129719,138.7457857",
-    "highlight": "ミズバショウの白い部分は花びらではなく仏炎苞です。通路から目線を下げると、その内側にある花序や水際に集まる葉を観察できます。"
+    "highlight": "ミズバショウの白い部分は花びらではなく仏炎苞です。通路から目線を下げると、その内側にある花序や水際に集まる葉を観察できます。",
+    "visitFaq": {
+      "question": "水ばしょうを見るのに湿地へ入りますか？",
+      "answer": "見学できる通路から眺めます。雪解けと開花の案内を見て訪ね、花や湿地に足を踏み入れず望遠で撮ります。"
+    }
   },
   {
     "slug": "sennen-no-yu",
@@ -673,7 +789,11 @@
     "coordinates": "37.1626251,138.7367803",
     "operator": "株式会社まちづくり川西",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "川西を巡る車やバスの旅の途中で利用できる日帰り湯です。夕方以降の料金区分があり、光の館や公園から戻る時間に合わせられます。"
+    "highlight": "川西を巡る車やバスの旅の途中で利用できる日帰り湯です。夕方以降の料金区分があり、光の館や公園から戻る時間に合わせられます。",
+    "visitFaq": {
+      "question": "周辺観光の最後に寄るなら何時に着くといいですか？",
+      "answer": "閉館時刻から逆算し、受付終了までに到着して入浴と休憩の時間を確保します。"
+    }
   },
   {
     "slug": "nakago-park",
@@ -696,7 +816,11 @@
     "coordinates": "37.1881728,138.7331136",
     "operator": "株式会社まちづくり川西",
     "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
-    "highlight": "高台の芝生と開けた眺めが特徴です。子どもと広場で遊ぶ予定と、近くの光の館での屋内鑑賞を一日に組み合わせられます。"
+    "highlight": "高台の芝生と開けた眺めが特徴です。子どもと広場で遊ぶ予定と、近くの光の館での屋内鑑賞を一日に組み合わせられます。",
+    "visitFaq": {
+      "question": "子ども連れなら何から回りますか？",
+      "answer": "着いたら芝生と駐車場への戻り道を確認し、まず外遊びへ。帰りの移動と休憩時間も別に確保します。"
+    }
   },
   {
     "slug": "mithila",
@@ -717,7 +841,11 @@
     "parking": "普通車・大型車可。車両の大きさによって進入条件が異なります。",
     "contact": "ミティラー美術館（025-752-2396）",
     "coordinates": "37.109333981034,138.80443517448",
-    "highlight": "インドのミティラー地方の民俗絵画を中心に収蔵する美術館です。画面を埋める反復模様を近くで見てから、一歩下がって全体の配置を眺めてみてください。"
+    "highlight": "インドのミティラー地方の民俗絵画を中心に収蔵する美術館です。画面を埋める反復模様を近くで見てから、一歩下がって全体の配置を眺めてみてください。",
+    "visitFaq": {
+      "question": "展示はどこから見始めると違いが分かりますか？",
+      "answer": "ミティラー画で画面を埋める線や文様を見てから、別地域の絵の人物や動物の描き方と比べると違いが見えてきます。"
+    }
   },
   {
     "slug": "jinguji",
@@ -740,7 +868,11 @@
     "coordinates": "37.1488346,138.7588801",
     "highlight": "観音堂と山門は、それぞれ立ち止まって木組みを見たい建物です。門から奥へ進む参道で、屋根の高さや見上げたときの軒の印象が変わります。",
     "operator": "神宮寺",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/section/yoran/statistics/statistics_10.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/section/yoran/statistics/statistics_10.html",
+    "visitFaq": {
+      "question": "公園の花見と堂の見学は一緒にできますか？",
+      "answer": "大井田の郷公園は隣接しています。先に観音堂や山門を公開範囲から見て、池と桜は公園の園路から鑑賞します。"
+    }
   },
   {
     "slug": "azisai-park",
@@ -761,7 +893,11 @@
     "parking": "普通車：20台",
     "contact": "",
     "coordinates": "37.099697,138.7936819",
-    "highlight": "公園は高台にあり、園内にも傾斜があります。花がまとまる場所を回るときは、下り坂で足元を見ながら短い区間に分けて歩けます。"
+    "highlight": "公園は高台にあり、園内にも傾斜があります。花がまとまる場所を回るときは、下り坂で足元を見ながら短い区間に分けて歩けます。",
+    "visitFaq": {
+      "question": "花を撮るときに斜面へ入る必要はありますか？",
+      "answer": "園路から花のまとまりを見渡せます。高低差があるので、濡れた日は無理に斜面を上り下りせず、歩ける範囲で角度を変えます。"
+    }
   },
   {
     "slug": "monet",
@@ -1118,10 +1254,10 @@
     "image": "/images/nearby/sasayama-ruins.webp",
     "address": "新潟県十日町市中条乙3081",
     "access": "十日町駅から車で約10分\n十日町駅から自転車で約20分",
-    "hours": "",
+    "hours": "遺跡広場の復元住居は自由見学。笹山縄文館の行事や利用は市の案内をご覧ください。",
     "price": "",
     "parking": "有",
-    "contact": "",
+    "contact": "十日町市 文化財課（025-757-5531）",
     "history": "縄文時代の遺構に加え、鎌倉から戦国時代の痕跡も見つかりました。",
     "highlight": "復元竪穴住居と出土を再現したモニュメントを見比べると、住まいと発掘時の様子をイメージできます。",
     "coordinates": "37.1586684,138.7804169",
@@ -1145,7 +1281,8 @@
         "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/05/DSCN1895-900x600.jpg",
         "alt": "笹山遺跡に併設された笹山縄文館の外観"
       }
-    ]
+    ],
+    "visitSource": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/rekishi_bunka/hakubutsukan/3586.html"
   },
   {
     "slug": "suwa-shrine",
@@ -1716,7 +1853,7 @@
     "hours": "",
     "price": "",
     "parking": "普通車：15台",
-    "contact": "十日町市観光協会",
+    "contact": "十日町市観光協会／公園の問い合わせ：十日町市 都市計画課（025-757-9937）",
     "history": "神宮寺の隣にある水辺の公園で、春は園内の桜が池の周囲を彩ります。",
     "highlight": "大小の池を巡ると、桜が水面に映る場所と枝を近くで眺める場所を選べます。",
     "coordinates": "37.1492232,138.7581712",
@@ -1741,7 +1878,8 @@
         "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/ooidanosatokouen-1-900x600.jpg",
         "alt": "大井田の郷公園の池に映る桜"
       }
-    ]
+    ],
+    "visitSource": "https://www.city.tokamachi.lg.jp/soshiki/kensetsubu/toshikeikakuka/3/gyomu/kouen_ryokudou/1450421233702.html"
   },
   {
     "slug": "oshirakura-rice-terraces",

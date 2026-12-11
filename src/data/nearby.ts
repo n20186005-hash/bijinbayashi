@@ -1,5 +1,10 @@
 import records from "./nearbyPlaces.json";
 
+interface VisitQuestion {
+  question: string;
+  answer: string;
+}
+
 interface NearbyPlace {
   slug: string;
   name: string;
@@ -26,10 +31,11 @@ interface NearbyPlace {
   visitSource?: string;
   coordinates?: string;
   gallery?: { image: string; source: string; alt: string }[];
+  visitFaq?: VisitQuestion;
   guide?: {
     detail: string;
     walk: string[];
-    faq: { question: string; answer: string };
+    faq: VisitQuestion;
   };
 }
 
