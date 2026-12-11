@@ -22,11 +22,24 @@ interface NearbyPlace {
   contact: string;
   operator?: string;
   operatorSource?: string;
+  operatorRole?: string;
   visitSource?: string;
   coordinates?: string;
+  gallery?: { image: string; source: string; alt: string }[];
+  guide?: {
+    detail: string;
+    walk: string[];
+    faq: { question: string; answer: string };
+  };
 }
 
 export const nearbyPlaces: NearbyPlace[] = records;
 export const nearbyPath = (slug: string) => `/nearby/${slug}/`;
+const googleMapsSearch = (query: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+
 export const mapPath = (place: NearbyPlace) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.coordinates || `${place.name} ${place.address || `新潟県十日町市 ${place.area}`}`)}`;
+  googleMapsSearch(`${place.name} ${place.address || `新潟県十日町市 ${place.area}`}`);
+
+export const coordinateMapPath = (place: NearbyPlace) =>
+  place.coordinates ? googleMapsSearch(place.coordinates) : undefined;

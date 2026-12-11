@@ -785,7 +785,26 @@
     "highlight": "中庭を囲む回廊と展示室を行き来しながら、作品で使われる水面や光と外の風景を見比べます。",
     "coordinates": "37.139042977034,138.76000829074",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
+    "guide": {
+      "detail": "キナーレの中庭を囲む回廊が、街と展示室の間の風景をつくります。歩く位置を変えると、中庭の水面が見える角度と額縁のように見える開口部の形が変わります。",
+      "walk": [
+        "受付で企画展の会期と当日の展示室を確認する",
+        "中庭側の回廊から常設展示へ進み、作品の間に回廊の眺めも楽しむ",
+        "時間があれば企画展を見て、十日町駅へ歩いて戻る"
+      ],
+      "faq": {
+        "question": "雨の日も回れますか？",
+        "answer": "屋内の展示室を中心に見学できます。中庭を眺める際は回廊側から見ると移動を短くできます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/monet-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2024/07/057.webp",
+        "alt": "越後妻有里山現代美術館のサロン"
+      }
+    ]
   },
   {
     "slug": "toppaku",
@@ -810,7 +829,26 @@
     "coordinates": "37.1409295,138.7568305",
     "operator": "十日町市教育委員会",
     "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/sonohokanokyoikukikan/3/gyomu/1450417362445.html",
-    "visitSource": "https://www.tokamachi-museum.jp/"
+    "visitSource": "https://www.tokamachi-museum.jp/",
+    "guide": {
+      "detail": "火焔型土器の大きな突起と王冠型土器のまとまりのある口縁を見比べます。続く織物展示では原料や道具、雪の展示では使い手の工夫に視点を移すと、各室のつながりが見えます。",
+      "walk": [
+        "十日町駅から歩き、受付で常設展の入口を確認する",
+        "縄文展示で土器の口縁を見比べ、織物と雪の常設展示へ進む",
+        "発掘地点も見たい場合は、別途車や自転車で笹山遺跡へ向かう"
+      ],
+      "faq": {
+        "question": "火焔型土器の実物を見るにはどちらに行けばいいですか？",
+        "answer": "出土品の展示はTOPPAKUへ。笹山遺跡では復元住居や出土地点のモニュメントを見学できます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/toppaku-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/toukamachisihakubutsukan-4-900x600.jpg",
+        "alt": "TOPPAKUの縄文土器の展示"
+      }
+    ]
   },
   {
     "slug": "tokamachi-library",
@@ -833,7 +871,26 @@
     "history": "1999年に開館した市の図書館で、映画『図書館戦争』の撮影にも使われました。",
     "highlight": "吹き抜けに沿って書架が段状に並び、閲覧席からも館内の構成が見渡せます。",
     "operator": "十日町市教育委員会",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/sonohokanokyoikukikan/2/gyomu/1450417280019.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/sonohokanokyoikukikan/2/gyomu/1450417280019.html",
+    "guide": {
+      "detail": "吹き抜けを囲む段状の書架は、同じ空間でも入口側と閲覧階とで見え方が異なります。読書席の向きと書架の高さに目を向けると、開放感を保ちながら資料を探せる館内の構成が見えてきます。",
+      "walk": [
+        "十日町駅西口から入口へ向かう",
+        "館内案内を見て、通行できる場所から吹き抜けと書架の配置を眺める",
+        "児童コーナーや閲覧席へ立ち寄り、利用者の動線を空けて退館する"
+      ],
+      "faq": {
+        "question": "雪の日も駅西口から緑道を通れますか？",
+        "answer": "緑道は積雪期に通れません。駅からは市道経由で向かうか、越後交通の十日町車庫から歩きます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/tokamachi-library-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2023/05/b3c1e03ab0e8109e95ec1ca4b432390f-900x675.jpg",
+        "alt": "十日町情報館の書架と閲覧席"
+      }
+    ]
   },
   {
     "slug": "hoshi-mori-museum",
@@ -855,7 +912,26 @@
     "contact": "星と森の詩美術館",
     "history": "館名は星襄一の木版画、藤巻秀正の彫刻、天田昭次の刀剣にちなんでいます。",
     "highlight": "駐車場から館までの彫刻を見ておくと、館内の企画展と森とのつながりを感じられます。",
-    "coordinates": "37.1525078,138.7217762"
+    "coordinates": "37.1525078,138.7217762",
+    "guide": {
+      "detail": "彫刻の並ぶプロムナードは、作品を正面から見るだけでなく、樹間の光ごと見られる屋外展示です。館内は企画展で構成されるので、目当ての作家がいる日は会期から訪問日を選びます。",
+      "walk": [
+        "駐車場から彫刻の並ぶ道へ入る",
+        "木立の中で作品を手前と奥から見比べてから美術館へ入る",
+        "企画展を見終えたら同じ道を戻り、来たときと反対の角度から彫刻を眺める"
+      ],
+      "faq": {
+        "question": "館名の由来になった作品はいつでも見られますか？",
+        "answer": "館内は企画展方式です。目当ての版画、彫刻、刀剣がある場合は、当期の展示内容を確認して日程を決めます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/hoshi-mori-museum-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/hoshitomorinoutabizyutsukan-3-900x506.jpg",
+        "alt": "木立に囲まれた星と森の詩美術館の建物"
+      }
+    ]
   },
   {
     "slug": "hachi-picture-book-museum",
@@ -877,7 +953,29 @@
     "contact": "鉢＆田島征三 絵本と木の実の美術館",
     "history": "鉢集落の旧小学校を、住民と絵本作家の田島征三が体験型の美術館に変えました。",
     "highlight": "教室や廊下に展開する物語を追うと、校舎の使われ方そのものが作品になっていることが伝わります。",
-    "coordinates": "37.1124405,138.6935052"
+    "coordinates": "37.1124405,138.6935052",
+    "guide": {
+      "detail": "廊下や教室に置かれた作品は、かつての学校生活を思わせる建物の中に物語をつなぎます。ひと部屋ずつ進み、教室だった場所がどう展示空間に使われているかを見てみましょう。",
+      "walk": [
+        "校舎へ入り、受付で開いている教室を確認する",
+        "廊下に沿って各教室を巡り、物語に出てくる登場人物を探す",
+        "子どもの休憩を挟み、バス利用なら帰りの便に合わせて出口へ戻る"
+      ],
+      "faq": {
+        "question": "土日に十日町駅からバスで行けますか？",
+        "answer": "市営バス吉田線は通常平日運行です。土日祝の見学は、車やタクシーを含めて往復手段を組みます。"
+      }
+    },
+    "operator": "特定非営利活動法人越後妻有里山協働機構",
+    "operatorSource": "https://satomono.jp/school/3057/",
+    "operatorRole": "開設・運営",
+    "gallery": [
+      {
+        "image": "/images/nearby/hachi-picture-book-museum-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2025/01/205-900x599.jpg",
+        "alt": "鉢の旧校舎内に展示された空間絵本の作品"
+      }
+    ]
   },
   {
     "slug": "kizakura-hill-park",
@@ -899,7 +997,26 @@
     "contact": "十日町市役所中里支所地域振興課",
     "history": "宮中取水施設の工事で出た土を使って丘が造られ、薄い黄色のウコン桜が植えられました。",
     "highlight": "先に咲くソメイヨシノと、咲き進むにつれて色が変わるウコン桜を見比べられます。",
-    "coordinates": "37.0665839,138.7009695"
+    "coordinates": "37.0665839,138.7009695",
+    "guide": {
+      "detail": "桜が植えられた盛土の丘は、枝の高さと信濃川の視線が重なる場所です。ウコン桜は開花が進むと色が変わるので、同じ木でも枝ごとに花の色を見比べられます。",
+      "walk": [
+        "公園名を目的地にして宮中の駐車場へ入る",
+        "丘の小径を歩いてソメイヨシノとウコン桜を見分ける",
+        "川を望む場所で立ち止まり、来た園路を戻る"
+      ],
+      "faq": {
+        "question": "ダムの魚道観察室と同じ場所ですか？",
+        "answer": "宮中地区で組み合わせられます。花見は公園、魚道の見学はダム側をそれぞれ目的地に設定します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/kizakura-hill-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/kizakuranookakouen_kizakura-1-900x671.jpg",
+        "alt": "黄桜の丘公園の並木と花"
+      }
+    ]
   },
   {
     "slug": "ubusuna-house",
@@ -921,7 +1038,27 @@
     "contact": "「大地の芸術祭の里」総合案内所",
     "history": "1924年築の越後中門造りの家を、陶芸を軸に展示と食事の場へ改修しました。",
     "highlight": "器だけでなく、いろりやかまどにも陶芸家の仕事が取り入れられています。",
-    "coordinates": "37.2037418,138.8222605"
+    "coordinates": "37.2037418,138.8222605",
+    "guide": {
+      "detail": "越後中門造りの家に入ると、茅葺き屋根の外観から、陶芸家が手を入れた台所やいろりへ視点が移ります。使われていた家の形と、作品として加わった器や造作を見比べてみましょう。",
+      "walk": [
+        "表から茅葺きの外観を眺め、玄関で公開範囲を確認する",
+        "一階のいろりやかまどを巡り、器と生活の空間を見比べる",
+        "上階が公開されていれば茶室の展示へ進み、食事の時間に合わせて戻る"
+      ],
+      "faq": {
+        "question": "ランチだけの予定でも開館日を確認したほうがいいですか？",
+        "answer": "昼食には作品鑑賞の入館料が必要です。作品公開日とランチ受付時間の両方を見てから行きましょう。"
+      }
+    },
+    "visitSource": "https://www.echigo-tsumari.jp/art/artwork/ubusuna_house/",
+    "gallery": [
+      {
+        "image": "/images/nearby/ubusuna-house-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2023/05/art_stay_ubusunahouse-3-900x600.jpg",
+        "alt": "うぶすなの家で器に盛りつけた食事"
+      }
+    ]
   },
   {
     "slug": "tashiro-seven-pools",
@@ -943,7 +1080,29 @@
     "contact": "",
     "history": "国の名勝・天然記念物で、鈴木牧之の著作にも登場します。土砂災害後に一番滝の景観が復元されました。",
     "highlight": "川を挟んで岩肌の層の向きが違い、同じ渓谷でも左右で崖の見え方が変わります。",
-    "coordinates": "36.9697667,138.7086723"
+    "coordinates": "36.9697667,138.7086723",
+    "guide": {
+      "detail": "釜川を隔てた岩壁の線に注目すると、片岸の層ともう一方の縦に切り立つ岩の違いが見えます。駐車場側からは、崖と水の流れを一緒に捉えると渓谷の深さが伝わります。",
+      "walk": [
+        "県道側の通行止め表示を読み、通行できる日に駐車場へ向かう",
+        "駐車場側の公開範囲で岩肌と川筋を観察する",
+        "閉鎖中の弁天滝側へ下りず、車道へ戻る"
+      ],
+      "faq": {
+        "question": "弁天滝の近くの展望台まで下りられますか？",
+        "answer": "観光協会は土砂崩れの影響で下りの歩道を閉鎖すると案内しています。公開範囲は駐車場側で、積雪期は現地への道路も閉まります。"
+      }
+    },
+    "operator": "十日町市・津南町",
+    "operatorSource": "https://online.bunka.go.jp/heritages/detail/201466",
+    "operatorRole": "文化財の管理団体",
+    "gallery": [
+      {
+        "image": "/images/nearby/tashiro-seven-pools-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/tashirononanatsugama_au3-900x600.jpg",
+        "alt": "田代の七ツ釜周辺の秋の渓谷"
+      }
+    ]
   },
   {
     "slug": "sasayama-ruins",
@@ -967,7 +1126,26 @@
     "highlight": "復元竪穴住居と出土を再現したモニュメントを見比べると、住まいと発掘時の様子をイメージできます。",
     "coordinates": "37.1586684,138.7804169",
     "operator": "十日町市",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/rekishi_bunka/hakubutsukan/3586.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/rekishi_bunka/hakubutsukan/3586.html",
+    "guide": {
+      "detail": "復元住居の屋根が地表に近い理由を考えながら歩き、次に出土を再現したモニュメントを見ます。遺構のある土地と、博物館で見られる土器を結び付けて覚えられる場所です。",
+      "walk": [
+        "入口の案内で広場と笹山縄文館の位置を確認する",
+        "広場を歩いて復元竪穴住居の外観を観察する",
+        "発掘のモニュメントを見て、出土品は市立博物館で続けて鑑賞する"
+      ],
+      "faq": {
+        "question": "笹山縄文館と遺跡広場の見学は同じですか？",
+        "answer": "広場には復元住居や発掘のモニュメントがあります。併設の縄文館は行事にも使われるため、入館が目的なら市の案内を先に参照してください。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/sasayama-ruins-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/05/DSCN1895-900x600.jpg",
+        "alt": "笹山遺跡に併設された笹山縄文館の外観"
+      }
+    ]
   },
   {
     "slug": "suwa-shrine",
@@ -989,7 +1167,26 @@
     "contact": "諏訪神社（社務所）",
     "history": "織物に携わる人々が信仰した御機神社が境内にあり、市の祭りでは八角形の神輿が担がれます。",
     "highlight": "境内の布の奉納から、織物産地に根づいた信仰を感じられます。",
-    "coordinates": "37.1302571,138.7625802"
+    "coordinates": "37.1302571,138.7625802",
+    "guide": {
+      "detail": "高台の参道を上がると市街地の視界が開きます。参拝のあとは御機神社で織物との結びつきをたどり、祭りの日なら八角神輿と掛け声にも注目します。",
+      "walk": [
+        "十日町駅から宮下町東の参道を目指す",
+        "鳥居をくぐって参拝し、境内の御機神社へ歩く",
+        "高台から街並みを眺め、参道を下る"
+      ],
+      "faq": {
+        "question": "八角神輿は普段から見学できますか？",
+        "answer": "神輿を担ぐ様子は八月の十日町おおまつりの見どころです。境内の通常参拝とは別に、祭りの行程を確かめてください。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/suwa-shrine-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2025/09/suwajinja02-900x600.jpg",
+        "alt": "十日町の諏訪神社の社殿正面"
+      }
+    ]
   },
   {
     "slug": "daitozan-museum",
@@ -1013,7 +1210,26 @@
     "highlight": "近代和風建築の主屋から庭へ目を移し、造り酒屋の煙突にも注目します。",
     "coordinates": "37.087197,138.605206",
     "operator": "一般財団法人大棟山美術博物館",
-    "operatorSource": "https://www.tokamachi-museum.jp/engine/wp-content/uploads/2020/03/books_clt_nenpo17.pdf"
+    "operatorSource": "https://www.tokamachi-museum.jp/engine/wp-content/uploads/2020/03/books_clt_nenpo17.pdf",
+    "guide": {
+      "detail": "旧主屋と表門の和風建築から庭へ進むと、住居、客を迎える場、造り酒屋の痕跡が同じ敷地に残ることがわかります。坂口安吾の部屋は、家の来歴を見たあとに訪ねると滞在の背景がつかめます。",
+      "walk": [
+        "松之山の旧村山家の表門から受付へ向かう",
+        "主屋の調度品と安吾の部屋を公開順路で見学する",
+        "庭から主屋を振り返り、造り酒屋の煙突を探して出口へ進む"
+      ],
+      "faq": {
+        "question": "冬でも主屋の中を見られますか？",
+        "answer": "博物館は冬季休業です。安吾の部屋や調度品を見たいときは春から秋の開館案内を確認します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/daitozan-museum-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2023/04/daiyouzan-900x600.jpg",
+        "alt": "木立の先に見える大棟山美術博物館の表門"
+      }
+    ]
   },
   {
     "slug": "kiyotsu-river-fresh-park",
@@ -1037,7 +1253,26 @@
     "highlight": "芝生から川へ向かうと、巨石のある親水区画と広い河原の表情が変わります。",
     "coordinates": "37.0295932,138.699055",
     "operator": "株式会社なかさと",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
+    "guide": {
+      "detail": "芝生、巨石の親水区画、足湯と、水辺との距離が場所ごとに変わります。芸術祭作品のプレスセンターは、開けた河原と建築が重なる位置から外観を見ると土地との関係がわかります。",
+      "walk": [
+        "芝生に車を入れず駐車場から園内へ歩く",
+        "芝生と作品の外観を巡り、開放中の親水区画や足湯へ寄る",
+        "水辺から離れて駐車場へ戻り、時間があれば隣のゆくら妻有へ向かう"
+      ],
+      "faq": {
+        "question": "キャンプは当日飛び込みで利用できますか？",
+        "answer": "キャンプは有料の完全予約制です。日帰りの散策と分けて計画し、宿泊する日は事前に区画を予約します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/kiyotsu-river-fresh-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2019/04/IMG_97811-900x600.jpg",
+        "alt": "清津川フレッシュパークの桜と園路"
+      }
+    ]
   },
   {
     "slug": "matsuo-shrine",
@@ -1059,7 +1294,29 @@
     "contact": "松代・松之山温泉観光案内所",
     "history": "松苧神社の本殿は1497年建立で、国の重要文化財です。茅葺き屋根は2019年に葺き替えられました。",
     "highlight": "正面から屋根の厚みを見て、境内の公開範囲を歩きながら横からの勾配も観察します。",
-    "coordinates": "37.1473981,138.6461142"
+    "coordinates": "37.1473981,138.6461142",
+    "guide": {
+      "detail": "本殿の木造部と大きな茅葺き屋根が、山上の小さな境内に収まっています。正面で参拝したあと横から屋根の勾配を見ると、林の中での建物の姿がよくわかります。",
+      "walk": [
+        "犬伏の登山道入口で歩き始める",
+        "山道を上り、境内で本殿と茅葺き屋根を見上げる",
+        "参拝を終えたら同じ登山道を明るいうちに下る"
+      ],
+      "faq": {
+        "question": "車で社殿の前まで行けますか？",
+        "answer": "観光協会のルートは犬伏の登山道入口から山道を約25分。車は登山道入口までとして、靴と帰りの時間を準備します。"
+      }
+    },
+    "operator": "松苧神社",
+    "operatorSource": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/681",
+    "operatorRole": "本殿の所有者",
+    "gallery": [
+      {
+        "image": "/images/nearby/matsuo-shrine-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/matsuozinzya-1-900x600.jpg",
+        "alt": "犬伏の松苧神社の境内にある木造の覆屋"
+      }
+    ]
   },
   {
     "slug": "futatsuya-ancient-lotus",
@@ -1081,7 +1338,26 @@
     "contact": "心の宿 やすらぎ",
     "history": "千葉の遺跡で発見された種から育った蓮が1960年に二ツ屋へ移植され、この地では1972年に花をつけました。",
     "highlight": "開いた花の手前に葉を入れると、葉と花の高さの違いがよく見えます。",
-    "coordinates": "37.07342182929,138.77745016561"
+    "coordinates": "37.07342182929,138.77745016561",
+    "guide": {
+      "detail": "二ツ屋に根づいた蓮は、同じ由来を持つ宝泉寺の蓮とは別の観賞地です。池の外から、花びらの開き具合と水面を覆う丸い葉の重なりを観察します。",
+      "walk": [
+        "二ツ屋の観賞地を目的地に指定する",
+        "足元の安定した見学場所から花と葉を眺める",
+        "池に入らず、見学した場所から駐車側へ戻る"
+      ],
+      "faq": {
+        "question": "宝泉寺の二千年蓮とは同じ池ですか？",
+        "answer": "別の地点です。二ツ屋は二ツ屋地区、宝泉寺は小泉地区なので、両方寄るときはそれぞれ地図で指定します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/futatsuya-ancient-lotus-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/hutatsuya-1-900x675.jpg",
+        "alt": "二ツ屋の池に広がる蓮の葉と花"
+      }
+    ]
   },
   {
     "slug": "hachi-stone-buddhas",
@@ -1103,7 +1379,29 @@
     "contact": "十日町市観光協会",
     "history": "禅師が天燈の降りたと伝わる石を本尊に祀ったという開山伝承が残り、石仏群は市指定文化財です。",
     "highlight": "約200体の石仏は表情や風化の程度が異なり、苔の間に並ぶ姿も見どころです。",
-    "coordinates": "37.1100894,138.6891132"
+    "coordinates": "37.1100894,138.6891132",
+    "guide": {
+      "detail": "石仏は顔つきや石の風化が一体ずつ違います。森全体を見渡してから一列ずつ目を近づけると、石像の間に育った苔も含めて境内の年月を感じられます。",
+      "walk": [
+        "鉢集落の案内から石仏へ向かう",
+        "境内の通路を歩いて、石仏の並びと表情を見比べる",
+        "石仏の間に入らず、通路を戻って集落側に出る"
+      ],
+      "faq": {
+        "question": "絵本と木の実の美術館と一緒に回れますか？",
+        "answer": "両方とも鉢集落です。美術館の開館時刻を軸にし、石仏の敷地には明るい時間に立ち寄ります。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/hachi-stone-buddhas-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/hachinoisibotoke-1-900x675.jpg",
+        "alt": "鉢の石仏の現地案内板"
+      }
+    ],
+    "operator": "鉢集落・鉢石仏保存会",
+    "operatorRole": "文化財の所有者・管理者",
+    "operatorSource": "https://www.tokamachi-museum.jp/archives/bunka_shi084/"
   },
   {
     "slug": "hosenji-lotus",
@@ -1127,7 +1425,26 @@
     "highlight": "花びらの色は開き具合で印象が変わり、寺の落ち着いた境内でゆっくり見比べられます。",
     "coordinates": "37.143846,138.723796",
     "operator": "曹洞宗 水澤山 宝泉寺",
-    "operatorSource": "https://www.tokamachishikankou.jp/spot/housenzinisennenhasu/"
+    "operatorSource": "https://www.tokamachishikankou.jp/spot/housenzinisennenhasu/",
+    "guide": {
+      "detail": "寺の通路と蓮の水面の高さが違うので、手前の葉を入れてみると花びらの立ち上がりがよく見えます。参拝と花の観賞は同じ境内で、通路を空けて順に楽しみます。",
+      "walk": [
+        "小泉の宝泉寺の入口へ向かう",
+        "境内で参拝し、通路の側から蓮の花を見る",
+        "花を見終えたら参拝者の動線を空けて入口へ戻る"
+      ],
+      "faq": {
+        "question": "花を見るならどの時期が目安ですか？",
+        "answer": "観光協会の目安は例年7月中旬です。蓮を主目的にするなら開花期の朝を候補にします。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/hosenji-lotus-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2022/07/IMG_20411-900x540.jpg",
+        "alt": "宝泉寺の境内に咲く二千年蓮"
+      }
+    ]
   },
   {
     "slug": "fushikuro-castle-ruins",
@@ -1142,14 +1459,36 @@
     "photoSource": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/hukurozyouseki-1-900x600.jpg",
     "image": "/images/nearby/fushikuro-castle-ruins.webp",
     "address": "新潟県十日町市上野",
-    "access": "新潟県十日町市上野の節黒城跡を目的地に設定し、現地の進入・駐車案内に従います。",
+    "access": "川西の上野地区から城跡展望台を目指します。地図で「節黒城跡」を指定し、現地の進入・駐車案内に従います。冬季は展望台を利用できません。",
     "hours": "展望台は冬季閉鎖。目安は11月下旬〜4月下旬。",
     "price": "",
     "parking": "",
     "contact": "(一社)十日町市観光協会",
     "history": "1352年に築かれたと伝わり、戦国時代には上野氏の居城として改修されました。",
     "highlight": "展望台からは信濃川を挟んで河岸段丘と対岸の市街地が見え、山城の位置を地形から読み取れます。",
-    "coordinates": "37.196325471208,138.72841615526"
+    "coordinates": "37.196325471208,138.72841615526",
+    "guide": {
+      "detail": "展望台から川の両側を眺めると、平らな段丘、市街地、その外に重なる丘陵の順に景色が広がります。防御の拠点だった高台の位置を、眼下の川筋から読み取れます。",
+      "walk": [
+        "上野側から城跡の案内に従って進む",
+        "展望台が開いていれば上がり、信濃川と河岸段丘を見比べる",
+        "見学後は来た道を引き返す"
+      ],
+      "faq": {
+        "question": "雪の季節も展望台を利用できますか？",
+        "answer": "展望台は例年11月下旬から4月下旬に閉鎖されます。展望が目的なら積雪期を避けて計画します。"
+      }
+    },
+    "operator": "個人",
+    "operatorSource": "https://www.tokamachi-museum.jp/archives/bunka_shi082/",
+    "operatorRole": "史跡の所有者・管理者",
+    "gallery": [
+      {
+        "image": "/images/nearby/fushikuro-castle-ruins-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/hukurozyouseki-2-900x600.jpg",
+        "alt": "節黒城跡の木造展望台"
+      }
+    ]
   },
   {
     "slug": "iwase-firefly-habitat",
@@ -1171,7 +1510,26 @@
     "contact": "",
     "history": "岩瀬に残る水辺はゲンジボタルとヘイケボタルの生息地です。",
     "highlight": "暗さに目が慣れてくると、水辺の奥と手前で光が明滅する様子が見えてきます。",
-    "coordinates": "37.206652906993,138.69381172433"
+    "coordinates": "37.206652906993,138.69381172433",
+    "guide": {
+      "detail": "街灯のない水辺なので、明るい場所から着いた直後は目を暗さに慣らします。光が見えても水際へ近づかず、観賞場所から点滅する範囲をじっくり追います。",
+      "walk": [
+        "明るさが残るうちに岩瀬の駐車場所と帰り道を確認する",
+        "日が落ちたら観賞範囲で静かに待ち、足元だけを照らす",
+        "車に戻るまで強い光やフラッシュを使わない"
+      ],
+      "faq": {
+        "question": "駐車場に余裕はありますか？",
+        "answer": "観光協会の案内では普通車4台分です。車を分けず、観賞場所に入る前に帰りの足元も確認します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/iwase-firefly-habitat-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/iwasehotarunosato-2-900x600.jpg",
+        "alt": "岩瀬ほたるの里の水路と周囲の田"
+      }
+    ]
   },
   {
     "slug": "kagami-pond",
@@ -1186,14 +1544,33 @@
     "photoSource": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/kagamigaike-2-900x675.jpg",
     "image": "/images/nearby/kagami-pond.webp",
     "address": "新潟県十日町市松之山中尾",
-    "access": "新潟県十日町市松之山中尾の鏡が池を目的地に設定し、現地の進入・駐車案内に従います。",
+    "access": "松之山中尾へ向かい、同じ名前の池と区別するため地図では住所か観光協会の座標を使います。現地の進入・駐車案内に従い、池の手前で歩ける範囲を確かめます。",
     "hours": "",
     "price": "",
     "parking": "",
     "contact": "松代・松之山温泉観光案内所",
     "history": "母の形見の鏡を抱いた娘の伝承は、謡曲や落語『松山鏡』としても伝わっています。",
     "highlight": "水面に木立が映る位置から眺めると、池の名と伝承が結びつきます。",
-    "coordinates": "37.058259438744,138.631067276"
+    "coordinates": "37.058259438744,138.631067276",
+    "guide": {
+      "detail": "木立の向こうで水面が開ける場所は、鏡の物語を知ってから見ると印象が変わります。水際に下りず、木の映り込みと池の輪郭を一緒に眺めるのが見どころです。",
+      "walk": [
+        "松之山中尾の地点を指定して向かう",
+        "歩ける範囲から森と水面の境目を眺める",
+        "濡れた斜面や池際に寄らず、同じ道を戻る"
+      ],
+      "faq": {
+        "question": "落語の『松山鏡』と関係がある場所ですか？",
+        "answer": "中尾の鏡をめぐる伝承は、謡曲や落語の『松山鏡』としても伝わっています。池の水面を見ながら物語をたどれます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/kagami-pond-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/kagamigaike-1-900x675.jpg",
+        "alt": "松之山中尾の鏡が池と岸辺の緑"
+      }
+    ]
   },
   {
     "slug": "keiji-rice-terraces",
@@ -1217,7 +1594,26 @@
     "highlight": "展望台からは田の曲線に加え、その背後の山並みまで一つの景色に入ります。",
     "coordinates": "37.1768938,138.820478",
     "operator": "東下組集落協定・東下組農地組合",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html",
+    "guide": {
+      "detail": "展望台からは緩い弧を描く畦と、奥に重なる山並みを一度に見渡せます。広角で谷全体を見たあと、目線を手前の田に戻すと斜面の勾配がわかります。",
+      "walk": [
+        "展望台駐車場まで車で入り、山歩きの靴に履き替える",
+        "遊歩道を約200メートル歩いて展望台へ上がる",
+        "畦には下りず、同じ遊歩道で駐車場へ戻る"
+      ],
+      "faq": {
+        "question": "展望台の直前まで車で行けますか？",
+        "answer": "車は案内のある展望台駐車場までです。そこから遊歩道を約200メートル歩きます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/keiji-rice-terraces-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/keizinotanada-2-900x600.jpg",
+        "alt": "慶地の展望場所から見渡す棚田と山並み"
+      }
+    ]
   },
   {
     "slug": "kitsunezuka-rice-terraces",
@@ -1232,14 +1628,33 @@
     "photoSource": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/kitsunezukanotanada-3-900x675.jpg",
     "image": "/images/nearby/kitsunezuka-rice-terraces.webp",
     "address": "新潟県十日町市松之山天水越",
-    "access": "新潟県十日町市松之山天水越の狐塚の棚田を目的地に設定し、現地の進入・駐車案内に従います。",
+    "access": "松之山天水越にある狐塚の棚田を地図に設定します。周辺の留守原や天水島とは地点が異なります。現地の案内に従い、農道を駐車場所として使わないでください。",
     "hours": "日中に鑑賞。農地や畦には立ち入らず、積雪期は道路の通行案内を確認してください。",
     "price": "道路や公開の展望場所からの鑑賞は無料。",
     "parking": "",
     "contact": "松代・松之山温泉観光案内所",
     "history": "かつて日本の棚田百選に選ばれ、その後の整備で区画の形が変わった棚田です。",
     "highlight": "畦の線や区画の幅に注目すると、今も耕作が続く斜面の使い方が見えてきます。",
-    "coordinates": "37.043291832089,138.58218669891"
+    "coordinates": "37.043291832089,138.58218669891",
+    "guide": {
+      "detail": "整備で形を変えた狐塚では、斜面に並ぶ区画の幅と畦の向きが観察の手掛かりです。田の色だけでなく、畦の線が斜面に沿ってどう伸びるかを眺めます。",
+      "walk": [
+        "天水越の狐塚を地図の目的地に指定する",
+        "農作業車を優先し、通行を妨げずに見渡せる位置を選ぶ",
+        "農地に入らず、斜面の区画を眺めて引き返す"
+      ],
+      "faq": {
+        "question": "田の中で三脚を使えますか？",
+        "answer": "田と畦は耕作者の土地です。機材は農地に置かず、通行の妨げにならない見学場所から撮ります。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/kitsunezuka-rice-terraces-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/kitsunezukanotanada-1-900x676.jpg",
+        "alt": "天水越の斜面に続く狐塚の棚田"
+      }
+    ]
   },
   {
     "slug": "kiyotsu-soko",
@@ -1263,7 +1678,26 @@
     "highlight": "元体育館の大きな空間と校舎側の部屋を見比べると、廃校の構造を生かした展示の違いがわかります。",
     "coordinates": "36.9873455,138.7399428",
     "operator": "特定非営利活動法人越後妻有里山協働機構",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/material/files/group/5/R8siteikanriichiran.pdf",
+    "guide": {
+      "detail": "元体育館は大型作品の収蔵と鑑賞に適した広い空間で、校舎棟には教室のスケールが残ります。公開範囲を巡りながら、同じ廃校でも部屋ごとに作品との距離が変わるところを見ます。",
+      "walk": [
+        "旧校舎に着いたら受付で公開棟を聞く",
+        "元体育館の広さを感じてから、開いている校舎棟の展示を巡る",
+        "清津峡へ続けて行く場合は、トンネル側の予約時刻と道順を見直す"
+      ],
+      "faq": {
+        "question": "清津峡トンネルの予約で美術館にも入れますか？",
+        "answer": "別施設です。美術館の開館日と入館条件、トンネルの予約枠をそれぞれ確認します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/kiyotsu-soko-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/isobeyukihisakinenkan-4-900x675.jpg",
+        "alt": "清津倉庫美術館のSoKoの表示"
+      }
+    ]
   },
   {
     "slug": "oida-no-sato-park",
@@ -1285,7 +1719,29 @@
     "contact": "十日町市観光協会",
     "history": "神宮寺の隣にある水辺の公園で、春は園内の桜が池の周囲を彩ります。",
     "highlight": "大小の池を巡ると、桜が水面に映る場所と枝を近くで眺める場所を選べます。",
-    "coordinates": "37.1492232,138.7581712"
+    "coordinates": "37.1492232,138.7581712",
+    "guide": {
+      "detail": "大小の池が近くにあり、桜の枝を正面に見る位置と水面の反射で見る位置を歩いて選べます。隣の神宮寺へ移ると、公園の水辺から観音堂や山門の造りへ見どころが変わります。",
+      "walk": [
+        "公園側の駐車場から池のある方へ入る",
+        "園路から桜の枝と水面の反射を観察する",
+        "時間があれば公園を出て、別の見学先として神宮寺へ向かう"
+      ],
+      "faq": {
+        "question": "神宮寺だけを地図で指定すれば公園に着きますか？",
+        "answer": "両者は隣接しています。池と桜が目的なら大井田の郷公園を指定し、神宮寺の観音堂とは分けて見学します。"
+      }
+    },
+    "operator": "十日町市",
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/kensetsubu/toshikeikakuka/3/gyomu/kouen_ryokudou/1450421233702.html",
+    "operatorRole": "公園の市案内",
+    "gallery": [
+      {
+        "image": "/images/nearby/oida-no-sato-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/ooidanosatokouen-1-900x600.jpg",
+        "alt": "大井田の郷公園の池に映る桜"
+      }
+    ]
   },
   {
     "slug": "oshirakura-rice-terraces",
@@ -1307,7 +1763,26 @@
     "contact": "十日町市総合観光案内所",
     "history": "渋海川が山あいを曲がる大白倉では、限られた斜面を田にしてきました。",
     "highlight": "田の高さの違いと谷の曲がり方を一緒に眺めると、地形に合わせた土地利用がわかります。",
-    "coordinates": "37.2190823,138.7145943"
+    "coordinates": "37.2190823,138.7145943",
+    "guide": {
+      "detail": "渋海川の谷を広く見渡すと、田の幅や段の高さが斜面によって変わります。川と畦を一枚に収めると、水路沿いの地形と耕地の位置関係が伝わります。",
+      "walk": [
+        "県道326号で大白倉の見学地点へ向かう",
+        "道路上で長く止まらず、通行を妨げない見通しのよい位置を選ぶ",
+        "谷を見渡したら農道へ入らず、同じ道路から戻る"
+      ],
+      "faq": {
+        "question": "田の近くまで車で下りられますか？",
+        "answer": "眺望は県道326号側が案内されています。農道へ入り込まず、安全に停められる場所から見学します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/oshirakura-rice-terraces-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/ooshirakuranotanada-2-900x675.jpg",
+        "alt": "大白倉の谷あいに広がる棚田"
+      }
+    ]
   },
   {
     "slug": "rusubara-rice-terraces",
@@ -1331,7 +1806,26 @@
     "highlight": "小屋を目印にすると、手前から奥へ連なる田の高さの違いが見えてきます。",
     "coordinates": "37.0483841,138.6129402",
     "operator": "天水・藤倉集落協定・天水・藤倉農地保存会",
-    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html"
+    "operatorSource": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/3/gyomu/9472.html",
+    "guide": {
+      "detail": "茅葺き小屋が画面に入る距離を取ると、田だけを写すときとは違って、斜面上の作業小屋と水田の位置関係が見えます。舗装路側から斜めに並ぶ畦の線を追ってみましょう。",
+      "walk": [
+        "松之山から国道405号で津南方面へ向かい駐車場へ入る",
+        "耕作地に入らず道路側から、茅葺き小屋と棚田を見渡す",
+        "国道に出る車を妨げないよう、駐車場所へ戻る"
+      ],
+      "faq": {
+        "question": "冬も津南方面への道から見学できますか？",
+        "answer": "積雪期は現地の国道区間が通行止めになります。雪の季節は通行止め区間を回り込む計画を立てず、開通後に訪ねます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/rusubara-rice-terraces-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/rusubaranotanada-2-900x675.jpg",
+        "alt": "秋の留守原の棚田と周辺の木立"
+      }
+    ]
   },
   {
     "slug": "senju-kannon",
@@ -1346,14 +1840,29 @@
     "photoSource": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/senzyukannon-900x600.jpg",
     "image": "/images/nearby/senju-kannon.webp",
     "address": "新潟県十日町市友重乙170-1",
-    "access": "新潟県十日町市友重乙170-1の千手観音を目的地に設定し、現地の進入・駐車案内に従います。",
+    "access": "川西の友重乙170-1を目指し、仁王門のある参道側から参拝します。同名の札所と区別するため「千手観音 十日町市友重」で検索し、現地の進入・駐車案内に従います。",
     "hours": "",
     "price": "",
     "parking": "",
     "contact": "長徳寺",
     "history": "坂上田村麻呂が観音像を安置したという伝承があり、仁王門と仁王像は市指定文化財です。",
     "highlight": "参道では仁王門の木組みと、両側に置かれた像の姿を見比べられます。",
-    "coordinates": "37.1705792,138.7509812"
+    "coordinates": "37.1705792,138.7509812",
+    "guide": {
+      "detail": "仁王門の左右で像の姿勢と表情を比べてから、境内で観音堂に向かいます。建物の軒や門の木組みを眺めると、像と門が一体で守り伝えられてきたことが実感できます。",
+      "walk": [
+        "友重の参道に入り、仁王門を目指す",
+        "門の左右で像の姿を見比べ、参拝へ進む",
+        "堂内を拝観する場合は長徳寺の案内に従い、参道から戻る"
+      ],
+      "faq": {
+        "question": "観音堂の内側まで自由に入れますか？",
+        "answer": "堂内拝観を希望する場合は、案内窓口の長徳寺に確認します。外からは仁王門と仁王像の見学を組めます。"
+      }
+    },
+    "operator": "長徳寺",
+    "operatorRole": "仁王門の所有者",
+    "operatorSource": "https://www.tokamachi-museum.jp/archives/bunka-shi001/"
   },
   {
     "slug": "seto-gorge",
@@ -1375,7 +1884,26 @@
     "contact": "(一社)十日町市観光協会",
     "history": "西田尻では清津川の谷が開け、近くの支流のホタルに合わせて集落の催しも行われます。",
     "highlight": "観光協会が案内する清津峡橋からは、谷の緑と水面を同時に眺められます。",
-    "coordinates": "36.996330994513,138.73183151059"
+    "coordinates": "36.996330994513,138.73183151059",
+    "guide": {
+      "detail": "橋の上では上流と下流で川の見え方が変わります。緑に見える水面だけを切り取らず、岸の木々と川の曲がりを入れると、西田尻の谷の奥行きがわかります。",
+      "walk": [
+        "瀬戸口入口から集落方向へ歩く",
+        "清津峡橋の歩ける場所で上流側と下流側を見比べる",
+        "川岸へ下りず、バス停または合法に停めた車へ戻る"
+      ],
+      "faq": {
+        "question": "清津峡渓谷トンネルと同じ入口ですか？",
+        "answer": "瀬戸渓谷は西田尻の清津峡橋からの眺めが中心です。トンネルとは別地点なので、ナビには瀬戸渓谷または瀬戸口入口を使います。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/seto-gorge-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/setokeikoku_au-1-900x675.jpg",
+        "alt": "瀬戸渓谷の川筋と木々の眺め"
+      }
+    ]
   },
   {
     "slug": "shimizu-rice-terraces",
@@ -1397,7 +1925,26 @@
     "contact": "松代・松之山温泉観光案内所",
     "history": "2011年の長野県北部地震後に大規模な地滑りで崩れ、2013年に復旧工事が完了しました。",
     "highlight": "折り重なる畦を眺めると、斜面に水田を取り戻した復旧の規模が伝わります。",
-    "coordinates": "37.1679927,138.6426202"
+    "coordinates": "37.1679927,138.6426202",
+    "guide": {
+      "detail": "斜面に沿う畦の線は、地すべりのあと農地を復旧した仕事の跡です。復旧した田の広がりを眺め、周辺の作品へ足を延ばす際も農地の内側へ踏み込まないようにします。",
+      "walk": [
+        "県道219号側から清水の案内地点へ向かう",
+        "車や農機の通行を確保し、道路側から畦の重なりを眺める",
+        "季節の公開案内を見て、時間が合えば周辺の芸術祭作品へ移動する"
+      ],
+      "faq": {
+        "question": "芸術祭の作品を見るために畦を横切れますか？",
+        "answer": "田や畦は農地です。作品へ移動する場合も公道と作品の案内経路を使います。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/shimizu-rice-terraces-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/shimizunotanada-1-900x506.jpg",
+        "alt": "斜面に広がる清水の棚田"
+      }
+    ]
   },
   {
     "slug": "shirokawa-dam-park",
@@ -1419,7 +1966,26 @@
     "contact": "松代・松之山温泉観光案内所",
     "history": "城川ダムの周りに公園が整備され、広場には地元の句会の句碑が建っています。",
     "highlight": "東屋付近で水面を見たあと、小径を上がると城の池と芸術祭作品のある一角へ移れます。",
-    "coordinates": "37.107689,138.5604304"
+    "coordinates": "37.107689,138.5604304",
+    "guide": {
+      "detail": "広場の句碑、東屋、貯水池が短い散策でつながります。遊歩道が開いていれば、ダムの水面と一段上にある城の池とで、木々の近さや水辺の広さを見比べられます。",
+      "walk": [
+        "まつだい駅側から室野へ車で向かい、道路の段差はゆっくり通る",
+        "広場で句碑を読み、東屋付近から貯水池を見る",
+        "道が開いていれば城の池へ上がり、広場へ戻る"
+      ],
+      "faq": {
+        "question": "ダムカードは現地でいつでも受け取れますか？",
+        "answer": "公園内での受け取りを前提にせず、十日町市松代支所や新潟県の配布案内を事前に確認します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/shirokawa-dam-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/shirokawadamukouen-2-900x599.jpg",
+        "alt": "城川ダム公園の広場と散策路"
+      }
+    ]
   },
   {
     "slug": "miyanaka-intake-dam",
@@ -1443,7 +2009,26 @@
     "highlight": "広い貯水面と左岸の岩層を見たあと、公開期には魚道観察室で水の流れを近くから見られます。",
     "coordinates": "37.065669925764,138.6974188037",
     "operator": "JR東日本",
-    "operatorSource": "https://www.tokamachishikankou.jp/spot/takanosudamu/"
+    "operatorSource": "https://www.tokamachishikankou.jp/spot/takanosudamu/",
+    "guide": {
+      "detail": "取水施設の上流と下流にある水位差を見たあと、魚道でその段差をどう越えるかを観察します。左岸に見える地層と人工の魚道の両方を一度に学べる場所です。",
+      "walk": [
+        "宮中の魚道観察室側に向かい、開放表示を読む",
+        "観察室から魚道の流れを見て、公開範囲で貯水面と左岸を眺める",
+        "立入範囲を守り、同じ公開側の通路から戻る"
+      ],
+      "faq": {
+        "question": "魚道観察室は有料ですか？",
+        "answer": "公開期間は例年4月20日から11月20日で、観察室は無料です。施設の制限区域には入らず、観察室側から見学します。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/miyanaka-intake-dam-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/takanosudamu-1-900x675.jpg",
+        "alt": "宮中取水ダム周辺の信濃川と貯水面"
+      }
+    ]
   },
   {
     "slug": "tokoji-temple",
@@ -1458,14 +2043,33 @@
     "photoSource": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/toukouzi-1-900x675.jpg",
     "image": "/images/nearby/tokoji-temple.webp",
     "address": "新潟県十日町市倉俣甲1451",
-    "access": "新潟県十日町市倉俣甲1451の東光寺を目的地に設定し、現地の進入・駐車案内に従います。",
+    "access": "中里の倉俣甲1451へ向かいます。「東光寺 十日町市倉俣」で検索すると同名の寺と区別できます。車は現地の進入・駐車案内に従い、門前から歩きます。",
     "hours": "",
     "price": "",
     "parking": "",
     "contact": "",
     "history": "室町時代の創建と伝わり、折れた松の立木に彫った観音を祀る観音堂があります。",
     "highlight": "堂の造作は地域の作家が担い、立木を生かした観音とともに木の使い方に注目できます。",
-    "coordinates": "37.0226068,138.7024212"
+    "coordinates": "37.0226068,138.7024212",
+    "guide": {
+      "detail": "観音堂では、立木を生かした観音にちなみ、堂そのものにも木の仕事が見られます。まず外観の軒と柱を観察し、堂内は境内の掲示で拝観範囲を確かめます。",
+      "walk": [
+        "倉俣で東光寺の住所を指定し、寺の入口へ向かう",
+        "参拝後、公開範囲から立木観音堂の建物を観察する",
+        "境内の通路を戻り、門前で立ち止まって通路をふさがない"
+      ],
+      "faq": {
+        "question": "立木観音は何に彫られていますか？",
+        "answer": "折れた松の立木に観音を彫ったと伝わります。像を拝観したい場合は当日の寺の案内に従ってください。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/tokoji-temple-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/toukouzi-2-900x600.jpg",
+        "alt": "秋の東光寺の参道と入口"
+      }
+    ]
   },
   {
     "slug": "tsutsujihara-park",
@@ -1489,7 +2093,26 @@
     "highlight": "花が見頃を迎えると、斜面の広がりを生かして株ごとの花の色を見比べられます。",
     "coordinates": "37.0901083,138.7608248",
     "operator": "つつじ原をよみがえらせる会",
-    "operatorSource": "https://www.tokamachishikankou.jp/spot/tsutsuziharakouen/"
+    "operatorSource": "https://www.tokamachishikankou.jp/spot/tsutsuziharakouen/",
+    "guide": {
+      "detail": "斜面を覆うツツジは、下から見上げると花の面が重なり、上の通路からは株ごとの色と広がりを見分けられます。復旧に取り組んだ住民の活動を知ると、園路の花景色の来歴もわかります。",
+      "walk": [
+        "伊達の公園駐車場から園路に入る",
+        "通路を歩き、斜面の下と上で花の色を見比べる",
+        "植栽の中には入らず園路を戻る"
+      ],
+      "faq": {
+        "question": "ツツジの花期はいつですか？",
+        "answer": "例年5月下旬から6月上旬です。祭りの日に限らず、観光協会の開花案内で見学日を選べます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/tsutsujihara-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/tsutsuziharakouen-4-900x600.jpg",
+        "alt": "つつじ原公園の入口と通路"
+      }
+    ]
   },
   {
     "slug": "chomeiji-ginkgo",
@@ -1511,7 +2134,26 @@
     "contact": "松代・松之山温泉観光案内所",
     "history": "推定樹齢約500年の雌株で、葉が落ちきると根雪になるという言い伝えがあります。",
     "highlight": "太い幹が途中で二股に分かれ、離れて見上げると枝の広がりまでよく見えます。",
-    "coordinates": "37.131103,138.611951"
+    "coordinates": "37.131103,138.611951",
+    "guide": {
+      "detail": "太い幹が途中で二つに分かれるため、根元の近くより少し引いた場所の方が樹形をつかめます。葉が色づく季節は、幹の分岐から上に伸びる枝の線を目でたどります。",
+      "walk": [
+        "まつだい駅南側から長命寺の入口へ歩く",
+        "参拝し、境内の通路から幹の分岐を見上げる",
+        "根元を踏み込まず、参拝者とすれ違える場所から出る"
+      ],
+      "faq": {
+        "question": "まつだい駅からの散策に組み込めますか？",
+        "answer": "長命寺は駅の南側です。駅前の農舞台と合わせる場合は、駅を起点にそれぞれの入口へ歩きます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/chomeiji-ginkgo-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/tyoumeizi-1-1-900x506.jpg",
+        "alt": "長命寺の境内で黄葉した大イチョウ"
+      }
+    ]
   },
   {
     "slug": "chojagahara-park",
@@ -1533,6 +2175,25 @@
     "contact": "十日町市観光協会",
     "history": "上新井の千手神社に隣接し、春には約100本のソメイヨシノを目当てに花見客が訪れます。",
     "highlight": "公園と神社の境で景色が変わり、開けた花見の空間と木陰を続けて楽しめます。",
-    "coordinates": "37.1601539,138.7420332"
+    "coordinates": "37.1601539,138.7420332",
+    "guide": {
+      "detail": "開けた桜の園路と、千手神社へ続く木立の境が見どころです。花を近くで見たあとは少し離れ、園路に沿う枝の並びを眺めてから神社側へ進めます。",
+      "walk": [
+        "川西支所の脇から公園へ歩く",
+        "園路で桜の並びを眺め、参拝する場合は千手神社の参道へ出る",
+        "入浴を組み合わせる日は川西支所側へ戻って千年の湯へ向かう"
+      ],
+      "faq": {
+        "question": "川西支所からどのくらい歩きますか？",
+        "answer": "支所脇の道を徒歩約5分です。公園は千手神社のそばにあり、花見の前後に参拝も組み込めます。"
+      }
+    },
+    "gallery": [
+      {
+        "image": "/images/nearby/chojagahara-park-view.webp",
+        "source": "https://www.tokamachishikankou.jp/wp/wp-content/uploads/2021/02/tyougaharakouen-3-900x600.jpg",
+        "alt": "長者ヶ原公園の春の桜と園路"
+      }
+    ]
   }
 ]

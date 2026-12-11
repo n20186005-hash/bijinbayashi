@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-import { nearbyPlaces, nearbyPath, mapPath } from "../../data/nearby";
+import { nearbyPlaces, nearbyPath, mapPath, coordinateMapPath } from "../../data/nearby";
 
 export function getStaticPaths() {
   return nearbyPlaces.map((place) => ({ params: { slug: place.slug }, props: { place } }));
@@ -9,7 +9,13 @@ export function getStaticPaths() {
 
 const { place } = Astro.props;
 const map = mapPath(place);
-const reviews = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name} ${place.address || `新潟県十日町市 ${place.area}`}`)}`;
+const coordinateMap = coordinateMapPath(place);
+const { guide } = place;
+const publicContact = place.contact || "十日町市観光協会";
+const isTerrace = place.kind === "棚田";
+const visitNote = isTerrace
+  ? "水田と畦は農地です。三脚を置かず、通行を妨げない公開範囲から鑑賞してください。"
+  : `${place.tip}。`;
 const hours = place.hours || "公開日や季節の利用案内は施設・観光協会の案内をご覧ください。";
 const price = place.price || "入場・体験に料金がかかる場合は、施設・観光協会の案内に掲載されます。";
 const access = place.access || "地図で入口を確認し、車で訪れる場合は観光案内に従って駐車してください。";
@@ -52,12 +58,13 @@ const faqs = [
   { question: "開館日や見学できる時間は？", answer: hours },
   { question: "入場や体験に料金はかかりますか？", answer: price },
   { question: "入口や駐車場はどこですか？", answer: [access, place.parking].filter(Boolean).join("\n") },
+  ...(guide ? [guide.faq] : []),
 ];
 ---
 
 <BaseLayout title={`${place.name}の見どころ・アクセス｜${place.area}`} description={`${place.summary}。${place.tip}。開館・料金・交通案内と地図を掲載。`} image={place.image} jsonLd={jsonLd}>
   <PageHero eyebrow={`新潟県十日町市・${place.area}`} title={place.name} description={`${place.summary}。`} image={place.image} imageAlt={place.name}>
-    <a href={map} class="button-secondary mt-6">地図で場所を見る</a>
+    <a href={map} class="button-secondary mt-6">{place.name}を地図で見る</a>
     <p class="mt-4 whitespace-pre-line text-sm text-white/85">{hours.split("\n")[0]}</p>
   </PageHero>
 
@@ -65,11 +72,28 @@ const faqs = [
     <div class="narrow">
       <nav aria-label="パンくずリスト" class="mb-8 text-sm"><a href="/">美人林</a> ／ <a href="/nearby/">周辺スポット</a> ／ <span aria-current="page">{place.name}</span></nav>
       <h2 class="display text-3xl">{place.kind}を訪ねる</h2>
-      <p class="lead mt-4">{place.summary}。{place.tip}。</p>
-      <dl class="card mt-8 grid gap-5 p-6 sm:grid-cols-2">
+      <p class="lead mt-4">{place.summary}。{!guide && `${place.tip}。`}</p>
+      {guide && (
+        <section aria-labelledby="about-place" class="card mt-8 p-6">
+          <h2 id="about-place" class="font-serif text-2xl">{place.name}について</h2>
+          <p class="mt-3 leading-8">
+            {place.operator
+              ? <><strong>{place.operatorRole || "管理・運営"}</strong>　{place.operator}</>
+              : isTerrace
+                ? <><strong>棚田の手入れ</strong>　地域の耕作者が農地として利用・保全しています。</>
+                : <><strong>現地の案内窓口</strong>　{publicContact}</>}
+          </p>
+          {place.history && <p class="mt-3 leading-8">{place.history}</p>}
+          <a class="mt-3 inline-block text-sm underline" href={place.operatorSource || place.visitSource || place.source}>
+            {place.operatorSource ? "管理主体の資料" : "見学・問い合わせの案内"}
+          </a>
+        </section>
+      )}
+      <h2 class="mt-10 font-serif text-2xl">基本情報</h2>
+      <dl class="card mt-4 grid gap-5 p-6 sm:grid-cols-2">
         <div><dt class="font-bold">所在地</dt><dd class="mt-1">{place.address || `新潟県十日町市 ${place.area}`}</dd></div>
         <div><dt class="font-bold">種別</dt><dd class="mt-1">{place.kind}</dd></div>
-        {place.operator && <div><dt class="font-bold">管理・運営</dt><dd class="mt-1">{place.operator} <a href={place.operatorSource} class="underline">出典</a></dd></div>}
+        {place.operator && <div><dt class="font-bold">{place.operatorRole || "管理・運営"}</dt><dd class="mt-1">{place.operator} <a href={place.operatorSource} class="underline">出典</a></dd></div>}
         {place.contact && <div><dt class="font-bold">問い合わせ先</dt><dd class="mt-1 whitespace-pre-line">{place.contact}</dd></div>}
         {place.parking && <div><dt class="font-bold">駐車場</dt><dd class="mt-1 whitespace-pre-line">{place.parking}</dd></div>}
       </dl>
@@ -77,7 +101,7 @@ const faqs = [
         <div><h2 class="font-serif text-2xl">開館・利用時間</h2><p class="mt-3 whitespace-pre-line leading-7">{hours}</p></div>
         <div><h2 class="font-serif text-2xl">料金</h2><p class="mt-3 whitespace-pre-line leading-7">{price}</p></div>
       </div>
-      {place.history && (
+      {place.history && !guide && (
         <div class="mt-10">
           <h2 class="font-serif text-2xl">歴史と背景</h2>
           <p class="mt-3 leading-7">{place.history}</p>
@@ -94,19 +118,42 @@ const faqs = [
     <div class="narrow">
       <h2 class="display text-3xl">見どころと歩き方</h2>
       <p class="mt-5 leading-8">{place.highlight}</p>
+      {guide && (
+        <>
+          <h3 class="mt-8 font-serif text-2xl">建物・景観の見どころ</h3>
+          <p class="mt-3 leading-8">{guide.detail}</p>
+          <h3 class="mt-8 font-serif text-2xl">おすすめの見学順</h3>
+        </>
+      )}
       <ol class="mt-5 list-decimal space-y-3 pl-6 leading-7">
+        {guide ? guide.walk.map((step) => <li>{step}。</li>) : <>
         <li>出発前に地図で{place.name}の入口を確認する。</li>
         <li>{place.route}。</li>
         <li>
           {related[0] ? <>見学後は<a class="underline" href={nearbyPath(related[0].slug)}>{related[0].name}</a>を次の候補にして、移動方法を確認する。</> : "見学後は入口に戻り、帰りの交通手段を確認する。"}
         </li>
+        </>}
       </ol>
+      {guide && (
+        <>
+          <h3 class="mt-8 font-serif text-2xl">見学前に知っておきたいこと</h3>
+          <p class="mt-3 leading-7">{visitNote} {isTerrace && `${place.tip}。`}</p>
+        </>
+      )}
       <h3 class="mt-8 font-serif text-2xl">写真を撮るなら</h3>
       <p class="mt-3 leading-7">{place.photo}を狙います。施設内の撮影は掲示に従い、通路や入口では人の流れを妨げない場所から撮ります。</p>
       <figure class="mt-6">
         <img src={place.image} alt={place.name} width="900" class="w-full rounded-3xl" loading="lazy" />
         <figcaption class="mt-2 text-sm"><a href={place.source} class="underline">写真掲載元・十日町市観光協会</a> ／ <a href={place.photoSource} class="underline">掲載写真を見る</a></figcaption>
       </figure>
+      {place.gallery?.map((photo) => (
+        <figure class="mt-6">
+          <img src={photo.image} alt={photo.alt} width="900" class="w-full rounded-3xl" loading="lazy" />
+          <figcaption class="mt-2 text-sm">
+            {photo.alt} ／ <a href={photo.source} class="underline">掲載写真を見る</a>
+          </figcaption>
+        </figure>
+      ))}
       <h3 class="mt-8 font-serif text-2xl">宿泊と組み合わせる</h3>
       <p class="mt-3 leading-7">{place.area === "松之山" ? "入浴と翌朝の美人林散策を組むなら松之山温泉へ。" : place.area === "松代" ? "翌朝も棚田を巡るなら松代・芝峠周辺、鉄道で移動するならまつだい駅からの送迎を確認します。" : "市内を鉄道で巡るなら十日町駅周辺、美人林まで足を延ばすなら松之山温泉が拠点です。"}</p>
     </div>
@@ -116,7 +163,7 @@ const faqs = [
     <div class="narrow">
       <h2 class="display text-3xl">評価・口コミ</h2>
       <p class="mt-4 leading-7">Google マップの地点情報で、直近の評価と来訪者の写真を確認できます。</p>
-      <a class="button-secondary mt-4" href={reviews}>Google マップで評価・口コミを見る</a>
+      <a class="button-secondary mt-4" href={map}>Google マップで評価・口コミを見る</a>
       <h2 class="display mt-12 text-3xl">よくある質問</h2>
       <div class="mt-5 space-y-3">
         {faqs.map(({ question, answer }) => (
@@ -128,7 +175,10 @@ const faqs = [
       </div>
       <h2 class="display mt-12 text-3xl">所在地と周辺スポット</h2>
       <p class="mt-4">{place.address || `新潟県十日町市 ${place.area}`}</p>
-      <a class="button-secondary mt-4" href={map}>Google マップで{place.name}を開く</a>
+      <div class="mt-4 flex flex-wrap items-center gap-4">
+        <a class="button-secondary" href={map}>Google マップで{place.name}を開く</a>
+        {coordinateMap && <a class="underline" href={coordinateMap}>地図で座標を確認</a>}
+      </div>
       <ul class="mt-6 space-y-2">
         {related.map((item) => <li><a class="underline" href={nearbyPath(item.slug)}>{item.name}</a></li>)}
         <li><a class="underline" href="/nearby/">周辺スポット一覧</a></li>

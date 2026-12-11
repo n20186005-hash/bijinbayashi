@@ -4,6 +4,10 @@ import SectionTitle from "../components/SectionTitle.astro";
 import PlanButton from "../components/PlanButton.astro";
 import Weather from "../components/Weather.astro";
 import { planItems, site, seo, seasonalStrategy } from "../data/site";
+import { nearbyPath, nearbyPlaces } from "../data/nearby";
+
+const featuredNearby = ["daitozan-museum", "matsuo-shrine", "toppaku", "monet", "kiyotsu-soko", "kiyotsu-river-fresh-park"]
+  .map((slug) => nearbyPlaces.find((place) => place.slug === slug)!);
 
 const forestItem = planItems.find((item) => item.id === "bijinbayashi")!;
 const baseUrl = Astro.site ?? new URL("https://bijinbayashi.example");
@@ -352,6 +356,24 @@ const stars = "★".repeat(starFull) + "☆".repeat(5 - starFull);
           <p class="mt-6 text-sm font-bold text-forest-700">周辺をめぐる →</p>
         </a>
       </div>
+    </div>
+  </section>
+
+  <section class="section-sm" aria-labelledby="nearby-guides">
+    <div class="shell">
+      <h2 id="nearby-guides" class="display text-3xl sm:text-4xl">美人林と一緒にめぐる周辺スポット</h2>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredNearby.map((place) => (
+          <li>
+            <a href={nearbyPath(place.slug)} class="card block h-full p-6">
+              <p class="text-sm text-slate-600">{place.area}・{place.kind}</p>
+              <h3 class="mt-2 font-serif text-xl">{place.name}</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-600">{place.summary}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a class="button-secondary mt-6" href="/nearby/">地域別の周辺スポット一覧</a>
     </div>
   </section>
 
