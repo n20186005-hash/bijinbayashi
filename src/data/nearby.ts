@@ -7,6 +7,7 @@ interface NearbyPlace {
   kind: string;
   summary: string;
   highlight: string;
+  history?: string;
   tip: string;
   route: string;
   photo: string;
@@ -21,6 +22,7 @@ interface NearbyPlace {
   contact: string;
   operator?: string;
   operatorSource?: string;
+  visitSource?: string;
   coordinates?: string;
 }
 
