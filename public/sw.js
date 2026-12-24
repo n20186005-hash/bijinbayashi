@@ -1,4 +1,4 @@
-const VERSION = "v1";
+const VERSION = "v2";
 const STATIC_CACHE = `bijinbayashi-static-${VERSION}`;
 const RUNTIME = `bijinbayashi-rt-${VERSION}`;
 const APP_SHELL = ["/", "/index.html"];
@@ -25,10 +25,6 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
-
-  const url = new URL(request.url);
-  // 天気データは常に最新を取得し、キャッシュしない。
-  if (url.origin === "https://api.open-meteo.com") return;
 
   if (request.mode === "navigate") {
     event.respondWith(
