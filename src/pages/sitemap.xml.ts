@@ -9,6 +9,7 @@ const pages = [
   "/gourmet/",
   "/nearby/",
   "/plan/",
+  "/travel-map/",
   "/card/",
   "/faq/",
   "/credits/",

@@ -1,0 +1,324 @@
+---
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
+const title = "美人林と十日町の観光マップ｜半日でめぐる5コース";
+const description = "美人林と十日町の旅。徒歩なら松代の駅前、車なら清津峡や棚田へ。5つのコースを地図で比べ、移動時間、清津峡の予約日、冬の通行条件を確認して出発しましょう。";
+const routes = [
+  {
+    "theme": "人文",
+    "title": "駅から古民家へ",
+    "color": "#8e4228",
+    "time": "まつだい駅往復｜徒歩・約3時間",
+    "intro": "初めて松代を訪ねる人へ。地元の米を売る店、棚田を作品として見る窓、雪に耐える家の順で、同じ稲作の風景を読み解きます。",
+    "tip": "火・水曜を避け、両館の開館日を合わせてから列車を選びます。冬の資料館は農舞台で受付する場合があるので先に確認。駅へ徒歩5分を見込み、残りは昼食と列車待ちに。",
+    "points": [
+      {
+        "num": 1,
+        "x": 121,
+        "y": 65,
+        "name": "道の駅 まつだいふるさと会館",
+        "url": "/nearby/matsudai-roadside/",
+        "source": "https://www.tokamachishikankou.jp/spot/matsudai_hurusatokaikan/",
+        "when": "9時半｜20分",
+        "via": "駅併設・徒歩すぐ",
+        "note": "無料・予約不要。売店で松代産の米や米粉のおやつを探します。"
+      },
+      {
+        "num": 2,
+        "x": 144,
+        "y": 104,
+        "name": "まつだい「農舞台」",
+        "url": "/nearby/nobutai/",
+        "source": "https://www.tokamachishikankou.jp/spot/noubutai/",
+        "when": "10時｜50〜60分",
+        "via": "駅の南側へ徒歩3〜5分",
+        "note": "館内は有料。窓越しに斜面を眺め、屋外作品も見るなら券の対象範囲を窓口で確認。"
+      },
+      {
+        "num": 3,
+        "x": 109,
+        "y": 121,
+        "name": "まつだい郷土資料館",
+        "url": "/nearby/matsudai-museum/",
+        "source": "https://www.tokamachishikankou.jp/spot/matsudaikyoudosiryoukan/",
+        "when": "11時過ぎ｜30〜40分",
+        "via": "隣の建物へ徒歩2〜5分",
+        "note": "有料・個人は当日受付が基本。古民家の太い梁や雪国の生活道具に注目。"
+      }
+    ]
+  },
+  {
+    "theme": "生態",
+    "title": "ブナの森と湯",
+    "color": "#225e46",
+    "time": "まつだい駅往復｜車・約4〜5時間",
+    "intro": "森の小さな変化を楽しみたい人に。まず展示で葉の形を覚え、次に林床に落ちた葉や幹を流れる雨の跡を探します。",
+    "tip": "自然体験は展示と別枠。日程が決まったら科学館の募集を確認し、タクシーなら森の迎えと温泉からの帰りも手配。昼食に約1時間、駅への帰路に車で25〜35分を確保します。",
+    "points": [
+      {
+        "num": 4,
+        "x": 123,
+        "y": 196,
+        "name": "森の学校「キョロロ」",
+        "url": "/nearby/kyororo/",
+        "source": "https://www.tokamachishikankou.jp/spot/kyororo/",
+        "when": "9時台｜60〜75分",
+        "via": "駅から車で約15分",
+        "note": "常設展示は一般有料・当日受付。野外活動の可否もここで相談。"
+      },
+      {
+        "num": 5,
+        "x": 160,
+        "y": 171,
+        "name": "美人林",
+        "url": "/guide/",
+        "source": "https://www.tokamachishikankou.jp/spot/bijinbayashi/",
+        "when": "10時半頃｜30〜45分",
+        "via": "科学館から入口へ徒歩5〜10分",
+        "note": "無料・散策予約不要。根を踏まず道の上から観察し、ぬかるみが深ければ入口で折り返します。"
+      },
+      {
+        "num": 6,
+        "x": 98,
+        "y": 271,
+        "name": "松之山温泉センター 鷹の湯",
+        "url": "/nearby/takanoyu/",
+        "source": "https://www.tokamachishikankou.jp/spot/takanoyu/",
+        "when": "昼食後｜40〜60分",
+        "via": "科学館へ徒歩で戻り車で15〜25分",
+        "note": "有料・当日受付。木曜を中心に休館日に注意。入浴前に水分をとり、湯上がりにも休憩を。"
+      }
+    ]
+  },
+  {
+    "theme": "水辺",
+    "title": "峡谷から魚道へ",
+    "color": "#155881",
+    "time": "塩沢石打IC発・宮中着｜車・約4〜5時間",
+    "intro": "内陸の十日町で水の旅をするなら、清津川の岩壁、開けた川原の景色、信濃川を遡る魚の通り道を順に見比べてみましょう。",
+    "tip": "魚道観察室の公開期に組む片道コース。清津峡の予約限定日は現地販売がないため、先に午前の枠を確保します。昼食と駐車待ちに計60〜90分。宮中から十日町駅までは別に車で30〜45分を見込みます。",
+    "points": [
+      {
+        "num": 7,
+        "x": 267,
+        "y": 393,
+        "name": "清津峡渓谷トンネル",
+        "url": "/nearby/kiyotsukyo/",
+        "source": "https://www.tokamachishikankou.jp/spot/kiyotsukyo/",
+        "when": "9時頃｜60〜90分",
+        "via": "ICから国道353号で車約25分＋駐車場から徒歩",
+        "note": "有料。指定日以外は現地で入坑券を購入。奥の水鏡だけでなく途中の見晴所から岩肌も観察。"
+      },
+      {
+        "num": 8,
+        "x": 210,
+        "y": 324,
+        "name": "清津川フレッシュパーク",
+        "url": "/nearby/kiyotsu-river-fresh-park/",
+        "source": "https://www.tokamachishikankou.jp/spot/kiyotsugawa_freshpark/",
+        "when": "11時頃｜30〜45分",
+        "via": "国道353号方面へ戻り芋川まで車20〜30分",
+        "note": "芝生での休憩は予約不要。キャンプは有料・要予約。増水時は川に近づかず、水辺の行程を省きます。"
+      },
+      {
+        "num": 9,
+        "x": 206,
+        "y": 259,
+        "name": "JR信濃川発電所宮中取水ダム（鷹ノ巣ダム）",
+        "url": "/nearby/miyanaka-intake-dam/",
+        "source": "https://www.tokamachishikankou.jp/spot/takanosudamu/",
+        "when": "13時頃｜20〜30分",
+        "via": "宮中方面へ車15〜25分",
+        "note": "魚道観察室は無料・例年4月20日〜11月20日公開。一般通路から観察し、管理区域には入らないでください。"
+      }
+    ]
+  },
+  {
+    "theme": "親子",
+    "title": "土器と絵本と美術",
+    "color": "#73428a",
+    "time": "十日町駅往復｜徒歩・約4〜5時間",
+    "intro": "雨が気になる日に、子どもと「形探し」。土器の縁の渦を覚えて、本の挿絵や現代美術にも似た線があるか探しましょう。",
+    "tip": "木〜日曜を候補に各館の臨時休館を確認。ワークショップは事前に対象年齢と申込方法を確認します。昼食は約1時間、駅への戻りは徒歩10〜15分。疲れたら図書館で切り上げても。",
+    "points": [
+      {
+        "num": 10,
+        "x": 218,
+        "y": 26,
+        "name": "十日町市博物館 TOPPAKU",
+        "url": "/nearby/toppaku/",
+        "source": "https://www.tokamachishikankou.jp/spot/tokamachi_museum/",
+        "when": "9時半｜45〜60分",
+        "via": "十日町駅から徒歩10〜15分",
+        "note": "一般有料・常設展は当日入館。火焔型土器を一つ選び、正面と横から形を比べます。"
+      },
+      {
+        "num": 11,
+        "x": 203,
+        "y": 72,
+        "name": "十日町情報館（図書館）",
+        "url": "/nearby/tokamachi-library/",
+        "source": "https://www.tokamachishikankou.jp/spot/jouhoukan/",
+        "when": "10時半過ぎ｜30〜45分",
+        "via": "近隣の情報館まで徒歩5〜10分",
+        "note": "館内閲覧は無料・予約不要。児童書を静かに楽しみ、撮影は館のルールに従います。"
+      },
+      {
+        "num": 12,
+        "x": 255,
+        "y": 85,
+        "name": "越後妻有里山現代美術館 MonET（モネ）",
+        "url": "/nearby/monet/",
+        "source": "https://www.tokamachishikankou.jp/spot/satoyamamuseum/",
+        "when": "昼食後｜45〜60分",
+        "via": "キナーレ方面へ徒歩10〜15分",
+        "note": "一般有料。企画展で券種が変わるので当日の展示を確認。中庭を囲む回廊で一息。"
+      }
+    ]
+  },
+  {
+    "theme": "里山",
+    "title": "三つの棚田を西へ",
+    "color": "#735600",
+    "time": "まつだい駅往復｜車・約2〜3時間",
+    "intro": "雪解け後の写真散歩に。蒲生の曲線、儀明の桜の木、星峠で谷を埋める田の広がりへと、少しずつ画角を広げます。",
+    "tip": "個人の展望に時間枠はありません。貸切タクシーは先に往復を相談。国道253号を上越方面へ進み、池尻から403号経由で星峠へ。帰りは駅まで車約20分。農作業が優先で、畦や私道には入りません。",
+    "points": [
+      {
+        "num": 13,
+        "x": 84,
+        "y": 42,
+        "name": "蒲生の棚田",
+        "url": "/nearby/kamo/",
+        "source": "https://www.tokamachishikankou.jp/spot/kamounotanada/",
+        "when": "9時頃｜15〜20分",
+        "via": "駅から車で約8分",
+        "note": "観賞用駐車場から展望台へ。普通車の見学は予約不要。"
+      },
+      {
+        "num": 14,
+        "x": 51,
+        "y": 58,
+        "name": "儀明の棚田",
+        "url": "/nearby/gimyo/",
+        "source": "https://www.tokamachishikankou.jp/spot/gimyounotanada/",
+        "when": "9時半頃｜10〜15分",
+        "via": "上越方面へ車5〜10分",
+        "note": "道路沿いの展望地点のみ。安全に駐車できなければ路上に停めず通過。"
+      },
+      {
+        "num": 15,
+        "x": 21,
+        "y": 105,
+        "name": "星峠の棚田",
+        "url": "/nearby/hoshitoge/",
+        "source": "https://www.tokamachishikankou.jp/spot/hoshitougenotanada/",
+        "when": "10時過ぎ｜25〜40分",
+        "via": "池尻経由で車15〜25分",
+        "note": "展望用駐車場を利用。団体バスは乗入れ協力金など別条件。積雪期は駐車場・展望台とも閉鎖。"
+      }
+    ]
+  }
+];
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>{title}</title>
+  <meta name="description" content={description}/>
+  <link rel="canonical" href={new URL("/travel-map/", Astro.site ?? Astro.url.origin)} />
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:image" content={new URL("/images/og.jpg", Astro.site ?? Astro.url.origin)}/>
+</head>
+<body>
+<main id="main">
+  <nav aria-label="ページ案内"><a href="/">美人林</a><a href="/nearby/">周辺スポット</a><a href="/plan/">旅のリスト</a></nav>
+  <h1>{title}</h1>
+  <p>美人林を歩くならコース2の生態コースへ。車がなければ①松代の人文散歩か④十日町駅からの親子旅が便利です。車で遠出する日は③清津川の水辺と⑤西の棚田のどちらか一方に絞ると、山道を往復する時間を減らせます。</p>
+  <figure id="map">
+    <svg viewBox="0 0 300 430" width="300" height="430" role="img" aria-labelledby="map-title map-desc">
+      <title id="map-title">松代・松之山・十日町・中里の位置関係</title>
+      <desc id="map-desc">北が上。松代の西が棚田、南が美人林。東に十日町市街、その南に宮中と清津峡。番号順の地名は図の下にあります。</desc>
+      <rect width="300" height="430" rx="22" fill="#f7f3df"/>
+      <g stroke="#b5c799" fill="none" stroke-width="2">
+        <path d="M4 145Q41 85 78 146T168 220 M4 157Q41 97 78 158T168 232 M4 169Q41 109 78 170T168 244"/>
+        <path d="M6 373L58 298L105 369L140 326L185 404 M40 325L56 332L69 316"/>
+      </g>
+      <path d="M180 430Q174 349 202 297T185 165Q157 119 183 0 M290 430Q254 349 201 315" fill="none" stroke="#aed6d8" stroke-width="10"/>
+      <g fill="#294739" font-size="18" font-weight="bold">
+        <text x="14" y="25">↑ 北</text><text x="102" y="29">松代</text><text x="216" y="134">十日町</text>
+        <text x="24" y="232">松之山</text><text x="220" y="226">信濃川</text><text x="143" y="373">清津川</text>
+      </g>
+      {routes.map(r => <g>
+        <polyline points={r.points.map(p => p.x + "," + p.y).join(" ")} fill="none" stroke={r.color} stroke-width="4" stroke-dasharray="5 4"/>
+        {r.points.map(p => <g>
+          <circle cx={p.x} cy={p.y} r="15" fill={r.color} />
+          <text x={p.x} y={p.y+6} fill="white" text-anchor="middle" font-size="18" font-weight="bold">{p.num}</text>
+        </g>)}
+      </g>)}
+    </svg>
+    <figcaption>北を上にした模式図。駅周辺を拡大しています。点線は訪問順で、実際の道路や川の流路は簡略化しています。</figcaption>
+    <ol>{routes.map((r,i) => <li><a href={"#course-"+i} style={{color:r.color}}>{i+1}　{r.theme} ｜ {r.title}</a><br/>{r.points.map(p=>p.num+" "+p.name).join(" → ")}</li>)}</ol>
+  </figure>
+  <p>時間は無雪期の個人旅行での計画例です。移動は前の地点からの目安で、山道の規制や混雑で変わります。地名から詳しい見どころへ、「利用案内」から観光協会の情報へ進めます。</p>
+  {routes.map((r,i) => <section id={"course-"+i} style={{borderColor:r.color}}>
+    <h2>{i+1}　{r.theme} ｜ {r.title}</h2>
+    <strong>{r.time}</strong><p>{r.intro}</p>
+    {r.points.map(p=><article>
+      <h3><a href={p.url}>{p.num}　{p.name}</a></h3>
+      <strong>{p.when}</strong><p>{p.via}</p><p>{p.note} <a href={p.source} aria-label={p.name+"の利用案内"}>利用案内</a></p>
+    </article>)}
+    <p>{r.tip}</p>
+    {i===2 && <p><a href="https://www.nakasato-kiyotsu.com/reservation/">清津峡の予約対象日と購入方法</a></p>}
+    {i===2 && <aside aria-labelledby="winter-tour">
+      <h3 id="winter-tour">冬の別プラン｜清津峡と越後妻有のアートを巡る一日</h3>
+      <p>雪道の運転を任せたい方には、越後湯沢駅西口集合または対象ホテル送迎で、清津峡・まつだい「農舞台」・MonETを巡る約7時間の有料ツアーもあります。上の水辺コースとは行き先が異なります。</p>
+      <p>専用車と清津峡・美術館の入場料を含むプランです。昼食代は各自負担です。希望日の送迎範囲、対象の入場券、積雪時の道路状況や催行の可否、予約条件は運営会社にご確認ください。</p>
+      <p>美人林はツアーに含まれません。<a href="#course-1">美人林を自分で歩く場合</a>、入林は無料です。</p>
+      <p><strong>広告</strong>　下のリンクから予約すると、当サイトが紹介料を受け取る場合があります。移動先は外部のViatorで、同社のプライバシーポリシーが適用されます。<a href="/privacy/#viator">紹介リンクの仕組み</a></p>
+      <a class="winter-link" href={"https://www.viator.com/tours/Niigata-Prefecture/Kiyotsu-Gorge-A-Mirror-to-Nature/d50159-5637869P2?pid=P00339361&mcid=42383&medium=link&campaign=bijinbayashi-com"} rel="sponsored noopener noreferrer">Viatorで冬の清津峡・アートツアーの日程と料金を見る</a>
+    </aside>}
+    <a href="#map">地図に戻る ↑</a>
+  </section>)}
+  <section>
+    <h2>里山へ出発する前に</h2>
+    <p>新緑や紅葉の週末は駐車待ちも考えて、平日の開館直後を候補に。霧や大雨なら山道を避け、市街地の開館中の施設を選びましょう。</p>
+    <p>冬は堺松側の道が雪で通れません。国道353号の坂下入口から冬用タイヤで入り、美人林の駐車場は除雪されないためキョロロの駐車場へ。防水の滑りにくい靴と滑り止めを用意し、深雪ならスノーシューや案内人を相談。装備や視界が不十分なら入林を見送ります。<a href="/access/">冬のアクセスと交通案内</a></p>
+    <p><a href="https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/norinka/4/gyomu/kuma/1450420854095.html">十日町市のクマ情報</a>を確認し、目撃場所や朝夕の単独行動は避けます。鈴や声で存在を知らせ、野生動物には近づかず、食べ物やごみは持ち帰ります。緊急時は警察110、救急・消防119です。</p>
+    <p>山間部では通信が途切れることも。予約票と帰りの時刻表は端末に保存し、カードに加えて現金も用意。海外からなら入国条件、旅券、旅行保険の連絡先、日本用の通信プランとAタイプの電源プラグも確認しましょう。</p>
+  </section>
+  <section>
+    <h2>よくある質問</h2>
+    <h3>車なしで美人林へ行けますか？</h3>
+    <p>ほくほく線まつだい駅からタクシーで約15分。無雪期は東頸バスの松之山温泉行きで堺松下車、徒歩約20分です。<a href="https://www.tokamachishikankou.jp/spot/bijinbayashi/">観光協会掲載の時刻表</a>で復路も確認してください。</p>
+    <h3>駅から2時間だけなら？</h3>
+    <p>まつだい駅で①の道の駅と農舞台に絞ると、列車の発車時刻に合わせやすくなります。</p>
+    <h3>清津峡は当日でも入れますか？</h3>
+    <p>予約限定日には現地販売がありません。通常日も出発前に営業と最終受付を確認し、駐車場から歩く時間を残してください。</p>
+    <h3>冬も星峠まで行けますか？</h3>
+    <p>冬の⑤は見送ってください。除雪されない星峠の展望台と駐車場は、雪解け次第で大型連休後まで使えない年もあります。④に替える場合も緑道を避け、除雪された市道を通ります。</p>
+  </section>
+</main>
+<Footer />
+</body>
+</html>
+<style>
+  aside{padding:1rem;margin:1.5rem 0;background:#eef4ef;border-radius:1rem}
+  aside h3{margin-top:0}
+  main .winter-link{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:64px;padding:.8rem 1rem;background:#173f32;color:white;border-radius:.75rem;text-align:center;line-height:1.55;text-decoration:none}
+  main .winter-link:hover{background:#102d23;text-decoration:underline}
+  main{max-width:48rem;margin:auto;padding:1.25rem 1rem 4rem;font-size:17px;line-height:1.85;color:#173126;overflow-wrap:anywhere}
+  nav{display:flex;flex-wrap:wrap;gap:1rem}
+  main a{text-decoration:underline;text-underline-offset:.2em;font-weight:700}
+  main a:focus-visible{outline:3px solid #a34b15;outline-offset:3px}
+  h1,h2,h3{font-family:var(--font-serif);line-height:1.5;margin:1em 0 .45em;font-weight:700}
+  h1{font-size:clamp(1.8rem,5vw,2.6rem)}h2{font-size:1.55rem}h3{font-size:1.18rem}
+  figure,section{margin:2rem 0;padding-top:1rem;border-top:4px solid #c8d7c5}
+  svg{display:block;margin:auto;width:300px;min-width:270px;max-width:100%;height:auto}
+  figcaption{font-size:16px;margin:1rem 0}
+  li,article{padding:1rem 0;border-bottom:1px solid #c8d7c5}
+  article h3{margin-top:0}p{margin:.75em 0}
+</style>
